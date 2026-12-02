@@ -50,3 +50,7 @@ at view time, because the static file is only refreshed when it is re-exported.
 ## What is not allowed in this repo
 
 No scraped or copied text: no call descriptions, eligibility text, PDFs or page snapshots. Only names, dates, numbers, tags and links to the original sources.
+
+`.github/scripts/validate-calls.mjs` enforces this schema before every deploy: unknown fields,
+values outside the lists above, multi-line text and text over 200 characters (160 for `programme`)
+make the deploy fail. `source_url` may be `""` while the link is not yet known.

@@ -1,0 +1,28 @@
+# This folder is published as the public site repo. It is an allowlist:
+# only the files below may be committed. Everything else is ignored, so a
+# stray PDF, saved page or text dump can't be pushed by accident.
+# If the site build ever adds a new top-level file (e.g. favicon.ico),
+# add a "!/name" line for it here.
+/*
+!/.gitignore
+!/.github/
+!/index.html
+!/assets/
+!/data/
+!/README.md
+!/LICENSE-ai-deadlines.txt
+
+/data/*
+!/data/calls.json
+!/data/SCHEMA.md
+
+*.pdf
+*.doc
+*.docx
+*.rtf
+*.mht
+*.mhtml
+*.warc
+*.webarchive
+*.txt
+!/LICENSE-ai-deadlines.txt

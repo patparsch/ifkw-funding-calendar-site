@@ -22,6 +22,15 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Refuse to deploy if the data has unknown fields or long/free text,
+      # or if anything other than the site files is in the repo.
+      - name: Check data/calls.json against the public schema
+        run: node .github/scripts/validate-calls.mjs data/calls.json
+      - name: Check the repo contains only allowed site files
+        run: node .github/scripts/validate-calls.mjs --tree .
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
