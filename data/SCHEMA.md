@@ -1,4 +1,4 @@
-# Data schema (version 2)
+# Data schema (version 3)
 
 `calls.json` is generated from the private SQLite database by `scripts/export_public.py`.
 Do not edit it by hand. It has `schema_version`, `updated`, `count` and a `calls` list.
@@ -25,6 +25,21 @@ Each call has only these fields:
 | `eligibility.professorship` | `required` \| `eligible` \| `excluded` \| `null` | `"eligible"` |
 | `eligibility.gender` | `women` \| `null` (open to all) | `null` |
 | `eligibility.citizenship` | `{include: [...], exclude: [...]}` with ISO codes or `EU`, or `null` (any) | `{"include": ["DE"], "exclude": []}` |
+| `eligibility.applicant_type` | `individual` \| `consortium` \| `institution` \| `nominee` \| `host` \| `unclear`. For `nominee`/`host`, the eligibility fields describe the person nominated or hosted, not the IfKW applicant | `"individual"` |
+| `eligibility.phd_status` | `yes` \| `submitted` \| `by_start` \| `candidate` \| `no` \| `unclear` | `"yes"` |
+| `eligibility.phd_window_status` | `limit` \| `no_limit` \| `not_applicable` \| `unknown`. Tells whether a `null` years-since-PhD means "no limit" or "unknown" | `"limit"` |
+| `eligibility.age_limit_status` | `limit` \| `no_limit` \| `unknown` (same role for `age_max`) | `"unknown"` |
+| `eligibility.years_since_habilitation_max` | number or `null` | `5` |
+| `eligibility.extension_max_years` | number or `null`, cap on extensions (childcare etc.) | `6` |
+| `eligibility.habilitation` | `required` \| `required_or_equivalent` \| `excluded` \| `optional_track` \| `irrelevant` \| `unclear` | `"irrelevant"` |
+| `eligibility.berufbarkeit` | `required` \| `required_or_holds_professorship` \| `excluded` \| `irrelevant` \| `unclear` | `"unclear"` |
+| `eligibility.holds_professorship` | `required` \| `allowed` \| `excluded` \| `unclear` (W2/W3) | `"excluded"` |
+| `eligibility.permanent_position` | `required` \| `allowed` \| `excluded` \| `unclear` | `"unclear"` |
+| `eligibility.citizenship_rule` | `any` \| `german_only` \| `non_german_only` \| `non_eu_only` \| `integrated_in_germany` \| `based_abroad` \| `unclear` | `"any"` |
+| `eligibility.host_region` | `germany` \| `bavaria` \| `lmu` \| `eu_associated` \| `abroad` \| `germany_or_abroad` \| `bavaria_or_france` \| `any` \| `unclear` | `"germany"` |
+| `eligibility.nomination_only` | bool or `null` | `false` |
+| `eligibility.verified` | `yes` \| `partial` \| `no` | `"yes"` |
+| `eligibility.source_url` | URL used for the eligibility data, or `null` | `"https://..."` |
 | `tags` | list of short tags (`prize`, `fellowship`, `travel`, `nomination-only`) | `["fellowship"]` |
 | `source_url` | URL to the official call | `"https://..."` |
 | `verified` | bool, `true` if checked against a 2025–2026 source | `true` |
