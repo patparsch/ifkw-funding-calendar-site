@@ -1,5 +1,5282 @@
 {
-  "schema_version": 1,
-  "updated": null,
-  "calls": []
+ "schema_version": 2,
+ "updated": "2026-12-02 13:27:09",
+ "count": 162,
+ "calls": [
+  {
+   "id": "akademie-der-wissenschaften-zu-goettingen-hannah-arendt",
+   "funder": "Akademie der Wissenschaften zu Goettingen",
+   "level": "DE-foundation",
+   "programme": "Hannah Arendt Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://adw-goe.de/artikel/fellowships-2027/",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-alexander-von-humboldt",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Alexander von Humboldt Professorship / Humboldt Research Professorship",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 10000000,
+   "max_duration_months": 84,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-feodor-lynen-research",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Feodor Lynen Research Fellowship (outgoing)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 4.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/feodor-lynen-research-fellowship",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-henriette-herz-scouting",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Henriette Herz Scouting Programme",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-humboldt-research-award",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Humboldt Research Award / Friedrich Wilhelm Bessel Research Award (nomination)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 80000,
+   "max_duration_months": 12,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only",
+    "prize"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-humboldt-research-fellowship",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Humboldt Research Fellowship (incoming; IfKW as host)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-15",
+   "deadlines": [
+    {
+     "date": "2027-03-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-jsps-research-fellowship",
+   "funder": "Alexander von Humboldt-Stiftung / JSPS",
+   "level": "DE-federal",
+   "programme": "JSPS Research Fellowship (Japan, outgoing)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-nstc-research-fellowship",
+   "funder": "Alexander von Humboldt-Stiftung / NSTC",
+   "level": "DE-federal",
+   "programme": "NSTC Research Fellowship (Taiwan, outgoing)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-philipp-schwartz-initiative",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Philipp Schwartz Initiative (researchers at risk)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": true
+  },
+  {
+   "id": "alexander-von-humboldt-stiftung-sofja-kovalevskaja-award",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Sofja Kovalevskaja Award / German Chancellor Fellowship",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship",
+    "prize"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "verified": false
+  },
+  {
+   "id": "amsterdam-fellowships",
+   "funder": "NIAS (Amsterdam)",
+   "level": "international",
+   "programme": "Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://nias.knaw.nl",
+   "verified": false
+  },
+  {
+   "id": "avicenna-studienwerk-promotionsfoerderung",
+   "funder": "Avicenna-Studienwerk",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.avicenna-studienwerk.de",
+   "verified": false
+  },
+  {
+   "id": "bacatec-project-funding",
+   "funder": "BaCaTeC (Bavaria California Technology Center)",
+   "level": "Bavaria",
+   "programme": "Project funding",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 20000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://lmu.de/en/about-lmu/international-network/lmu-nyu-research-cooperation-program/",
+   "verified": true
+  },
+  {
+   "id": "badw-junges-kolleg",
+   "funder": "Bayerische Akademie der Wissenschaften (BAdW)",
+   "level": "Bavaria",
+   "programme": "Junges Kolleg",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": 35,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://badw.de/fileadmin/akademie/jungeskolleg/ausschreibung/Ausschreibung-Junges-Kolleg-2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "bayerische-forschungsstiftung-collaborative-industry",
+   "funder": "Bayerische Forschungsstiftung",
+   "level": "Bavaria",
+   "programme": "Collaborative industry-science projects",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.forschungsstiftung.bayern.de/wp-content/uploads/2024-01-01_Foerderprogramm.pdf",
+   "verified": false
+  },
+  {
+   "id": "bayfor-bayintan",
+   "funder": "BayFOR",
+   "level": "Bavaria",
+   "programme": "BayIntAn (Bayerisch-Internationale Anschubfinanzierung)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 10000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.bayfor.org/en/research-funding/bayintan.php",
+   "verified": true
+  },
+  {
+   "id": "bayfrance-bavarian-french-cooperation-in-teaching-and",
+   "funder": "BayFrance",
+   "level": "Bavaria",
+   "programme": "Bavarian-French cooperation in teaching and research",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-04-15",
+   "deadlines": [
+    {
+     "date": "2027-04-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 5000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://graduiertenzentrum.uni-passau.de/en/aktuelles/news/call-for-proposals-bavarian-french-co-operation-in-teaching-and-research",
+   "verified": true
+  },
+  {
+   "id": "bayhost-research-stays-in-eastern-europe",
+   "funder": "BAYHOST",
+   "level": "Bavaria",
+   "programme": "Research stays in Eastern Europe",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 1000,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.uni-regensburg.de/bayhost/foerderung-und-stipendien/ins-oestliche-europa/forschungsaufenthalte",
+   "verified": true
+  },
+  {
+   "id": "baylat-country-centre-calls",
+   "funder": "BAYLAT / BayCHINA / Bayerisch-Indisches Zentrum",
+   "level": "Bavaria",
+   "programme": "Country-centre calls",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.bayfor.org/en/research-funding/bayintan.php",
+   "verified": false
+  },
+  {
+   "id": "bidt-graduate-center-doctoral-track",
+   "funder": "bidt",
+   "level": "Bavaria",
+   "programme": "Graduate Center - doctoral track",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-17",
+   "deadlines": [
+    {
+     "date": "2027-02-17",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://en.bidt.digital/?p=186",
+   "verified": true
+  },
+  {
+   "id": "bidt-graduate-center-postdoc-track",
+   "funder": "bidt",
+   "level": "Bavaria",
+   "programme": "Graduate Center - postdoc track",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://en.bidt.digital/?p=186",
+   "verified": true
+  },
+  {
+   "id": "bidt-interdisziplinaere-konsortialprojekte",
+   "funder": "bidt (Bayerisches Forschungsinstitut fuer Digitale Transformation)",
+   "level": "Bavaria",
+   "programme": "Interdisziplinaere Konsortialprojekte (annual call)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.bidt.digital/wp-content/uploads/sites/2/2026/02/bidt_KON-2026_Ausschreibung.pdf",
+   "verified": true
+  },
+  {
+   "id": "bidt-research-focus-generative-ai",
+   "funder": "bidt",
+   "level": "Bavaria",
+   "programme": "Research Focus Generative AI",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 48,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://en.bidt.digital/?p=186",
+   "verified": true
+  },
+  {
+   "id": "blm-commissioned-studies-innovationsfoerderung-2026",
+   "funder": "Bayerische Landeszentrale fuer neue Medien (BLM)",
+   "level": "Bavaria",
+   "programme": "Commissioned studies / Innovationsfoerderung 2026",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.blm.de/files/pdf2/teilnahmebedingungen-innovationsfoerderung-2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "bmbfsfj-rahmenbekanntmachung-foerderrichtlinie-digitales",
+   "funder": "BMBFSFJ",
+   "level": "DE-federal",
+   "programme": "Rahmenbekanntmachung / Foerderrichtlinie 'Digitales Lernen'",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.bmbfsfj.bund.de/resource/blob/285794/fd923c6f638e4875a7a1cf6a70cc0d17/digitales-lernen-rahmenbekanntmachung-foerderrichtlinie-data.pdf",
+   "verified": false
+  },
+  {
+   "id": "bmftr-bekanntmachung-aktuelle-und-kuenftige",
+   "funder": "BMFTR",
+   "level": "DE-federal",
+   "programme": "Bekanntmachung 'Aktuelle und kuenftige Herausforderungen demokratischer Gesellschaften' (18.05.2026)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/05/2026-05-18-bekanntmachung-demokratische-gesellschaften.html",
+   "verified": true
+  },
+  {
+   "id": "bmftr-ssh-bekanntmachungen-under-framework-orientierung",
+   "funder": "BMFTR",
+   "level": "DE-federal",
+   "programme": "SSH Bekanntmachungen under framework 'Orientierung fuer eine Welt im Wandel' (2026-2032)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.forschungsfoerderung.uni-bayreuth.de/pool/dokumente/f-newsletter-dokumente/2026_05/BMFTR_Orientierung_fuer_eine_Welt_im_Wandel.pdf",
+   "verified": true
+  },
+  {
+   "id": "bmftr-transformationen-in-der-demokratie",
+   "funder": "BMFTR",
+   "level": "DE-federal",
+   "programme": "Transformationen in der Demokratie",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://uni-tuebingen.de/forschung/service/forschungsfoerdernachrichten/ausschreibungen/sozialwissenschaften/newsfullview-sozialwiss/article/bmftr-transformationen-in-der-demokratie/",
+   "verified": false
+  },
+  {
+   "id": "bundeszentrale-fuer-politische-bildung-demokratie-im-netz-2",
+   "funder": "Bundeszentrale fuer politische Bildung (bpb)",
+   "level": "DE-federal",
+   "programme": "Demokratie im Netz 2.0",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://bpb.de/system/files/dokument_pdf/Ausschreibung_Foerderprogramm_Demokratie_im_Netz_2.0.pdf",
+   "verified": true
+  },
+  {
+   "id": "casbs-residential-fellowships",
+   "funder": "Center for Advanced Study in the Behavioral Sciences (CASBS), Stanford",
+   "level": "international",
+   "programme": "Residential fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://casbs.stanford.edu",
+   "verified": false
+  },
+  {
+   "id": "center-for-advanced-studies-cas-research-groups",
+   "funder": "Center for Advanced Studies (CAS LMU)",
+   "level": "LMU",
+   "programme": "CAS Research Groups",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.cas.lmu.de/en/programs/cas-research-groups/call-for-applications/",
+   "verified": false
+  },
+  {
+   "id": "center-for-advanced-studies-junior-researcher-in-residence",
+   "funder": "Center for Advanced Studies (CAS LMU)",
+   "level": "LMU",
+   "programme": "Junior Researcher in Residence",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://cms-cdn.lmu.de/media/42-cas/downloads/call-junior-researcher-in-residence-sose-2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "center-for-advanced-studies-visiting-fellowships",
+   "funder": "Center for Advanced Studies (CAS LMU)",
+   "level": "LMU",
+   "programme": "Visiting Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.lmu.de/en/about-lmu/working-at-lmu/academic-careers/funding-opportunities/",
+   "verified": false
+  },
+  {
+   "id": "cost-association-cost-actions",
+   "funder": "COST Association",
+   "level": "EU",
+   "programme": "COST Actions (open call)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 600000,
+   "max_duration_months": 48,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.findmymoney.app/opportunities/cost-open-call-2026-cost-actions/",
+   "verified": true
+  },
+  {
+   "id": "cusanuswerk-promotionsfoerderung",
+   "funder": "Cusanuswerk",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.cusanuswerk.de",
+   "verified": false
+  },
+  {
+   "id": "daad-kongressreisenprogramm",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "Kongressreisenprogramm (conference travel)",
+   "status": "paused",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 5.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/?detail=57369745",
+   "verified": true
+  },
+  {
+   "id": "daad-kurzzeitdozenturen",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "Kurzzeitdozenturen (short-term guest lectureships abroad)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/",
+   "verified": false
+  },
+  {
+   "id": "daad-ppp-projektbezogener-personenaustausch",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "PPP - Projektbezogener Personenaustausch (bilateral researcher exchange)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.daad.de/de/infos-services-fuer-hochschulen/programme-der-projektfoerderung/detail/detail/ppp-joint-research-bilateral-collaboration/?pfp-id=57299799",
+   "verified": true
+  },
+  {
+   "id": "daad-prime",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "PRIME (Postdoctoral Researchers International Mobility Experience)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-04-15",
+   "deadlines": [
+    {
+     "date": "2027-04-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 18,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/prime/prime-applicants/",
+   "verified": true
+  },
+  {
+   "id": "daad-research-grants-for-doctoral-candidates-and-postdocs",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "Research grants for doctoral candidates and postdocs going abroad",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/",
+   "verified": false
+  },
+  {
+   "id": "daad-vortragsreisenprogramm",
+   "funder": "DAAD",
+   "level": "DE-federal",
+   "programme": "Vortragsreisenprogramm (lecture tours)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/im-ausland-studieren-forschen-lehren/daad_vortragsreisen_faq.pdf",
+   "verified": false
+  },
+  {
+   "id": "daimler-und-benz-stiftung-ladenburger-diskurse",
+   "funder": "Daimler und Benz Stiftung",
+   "level": "DE-foundation",
+   "programme": "Ladenburger Diskurse (conference funding)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "verified": false
+  },
+  {
+   "id": "daimler-und-benz-stiftung-postdoc-stipends",
+   "funder": "Daimler und Benz Stiftung",
+   "level": "DE-foundation",
+   "programme": "Postdoc stipends",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "deutsch-amerikanische-fulbright-kommission-doktorand",
+   "funder": "Deutsch-Amerikanische Fulbright-Kommission",
+   "level": "international",
+   "programme": "Doktorand:innenprogramm (research stays in the US)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://fulbright.de/stipendien/programm/doktorandinnenprogramm",
+   "verified": true
+  },
+  {
+   "id": "deutsch-amerikanische-fulbright-kommission-fulbright",
+   "funder": "Deutsch-Amerikanische Fulbright-Kommission",
+   "level": "international",
+   "programme": "Fulbright-Cottrell Award",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://fulbright.de/stipendien/programm/doktorandinnenprogramm",
+   "verified": true
+  },
+  {
+   "id": "deutsch-amerikanische-fulbright-kommission-german-scholars",
+   "funder": "Deutsch-Amerikanische Fulbright-Kommission",
+   "level": "international",
+   "programme": "German Scholars / Forschung & Lehre",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://fulbright.de",
+   "verified": false
+  },
+  {
+   "id": "dfg-and-sshrc-german-canadian-international-research",
+   "funder": "DFG and SSHRC",
+   "level": "DE-federal",
+   "programme": "German-Canadian International Research Training Groups (IfR 26-59)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "verified": true
+  },
+  {
+   "id": "dfg-deutsch-israelische-projektkooperation",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Deutsch-Israelische Projektkooperation (DIP) (IfR 26-82)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "verified": true
+  },
+  {
+   "id": "dfg-emmy-noether-programm",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Emmy Noether-Programm",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 72,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": 2.0,
+    "years_since_phd_max": 4.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/resource/blob/390450/prospects-foerderangebot-postdocs.pdf",
+   "verified": true
+  },
+  {
+   "id": "dfg-forschungsgruppen",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Forschungsgruppen (Research Units)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 48,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de",
+   "verified": false
+  },
+  {
+   "id": "dfg-gottfried-wilhelm-leibniz-preis",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Gottfried Wilhelm Leibniz-Preis (2028 round)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-13",
+   "deadlines": [
+    {
+     "date": "2027-01-13",
+     "kind": "nomination",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 2500000,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only",
+    "prize"
+   ],
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/prizes/leibniz-prize",
+   "verified": true
+  },
+  {
+   "id": "dfg-graduiertenkollegs",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Graduiertenkollegs (Research Training Groups)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de",
+   "verified": false
+  },
+  {
+   "id": "dfg-heinz-maier-leibnitz-preis",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Heinz Maier-Leibnitz-Preis",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 200000,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 6.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only",
+    "prize"
+   ],
+   "source_url": "https://tu-dresden.de/forschung-transfer/services-fuer-forschende/preise-fuer-forschende/aktuelle-ausschreibungen/heinz-maier-leibnitz-preis",
+   "verified": true
+  },
+  {
+   "id": "dfg-heisenberg-programm",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Heisenberg-Programm",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 60,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": "eligible",
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/resource/blob/390450/prospects-foerderangebot-postdocs.pdf",
+   "verified": true
+  },
+  {
+   "id": "dfg-kolleg-forschungsgruppen",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Kolleg-Forschungsgruppen (Centres for Advanced Studies in the Humanities and Social Sciences)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.uni-due.de/apps/rss.php?db=izfb&id=200",
+   "verified": false
+  },
+  {
+   "id": "dfg-open-research-area-for-the-social-sciences",
+   "funder": "DFG (with ANR, ESRC, NWO and others)",
+   "level": "DE-federal",
+   "programme": "Open Research Area (ORA) for the Social Sciences",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/research_funding/international_cooperation/funding/ora/",
+   "verified": false
+  },
+  {
+   "id": "dfg-reinhart-koselleck-projekte",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Reinhart Koselleck-Projekte",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 1250000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": "eligible",
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/research_funding/programmes/individual/reinhart_koselleck_projects",
+   "verified": true
+  },
+  {
+   "id": "dfg-sachbeihilfe",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Sachbeihilfe (Research Grants)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/resource/blob/390450/prospects-foerderangebot-postdocs.pdf",
+   "verified": true
+  },
+  {
+   "id": "dfg-sachbeihilfe-module-eigene-stelle",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Sachbeihilfe module Eigene Stelle (Temporary Position for Principal Investigator)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/resource/blob/390450/prospects-foerderangebot-postdocs.pdf",
+   "verified": true
+  },
+  {
+   "id": "dfg-schwerpunktprogramme-initiative-and-project-calls",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Schwerpunktprogramme (Priority Programmes): initiative and project calls",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 72,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "verified": false
+  },
+  {
+   "id": "dfg-sonderforschungsbereiche",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Sonderforschungsbereiche (Collaborative Research Centres)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de",
+   "verified": false
+  },
+  {
+   "id": "dfg-t-ap-preparing-for-tomorrow-societies-and-strategies-in",
+   "funder": "DFG (with Trans-Atlantic Platform partners)",
+   "level": "DE-federal",
+   "programme": "T-AP 'Preparing for Tomorrow - Societies and Strategies in Times of Transition'",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-26",
+   "verified": true
+  },
+  {
+   "id": "dfg-walter-benjamin-programm",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Walter Benjamin-Programm",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de/resource/blob/392674/prospects-walter-benjamin-programm-2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "dfg-wissenschaftliche-netzwerke",
+   "funder": "DFG",
+   "level": "DE-federal",
+   "programme": "Wissenschaftliche Netzwerke (Scientific Networks)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de",
+   "verified": false
+  },
+  {
+   "id": "dfg-with-fwf-and-snsf-d-a-ch-lead-agency-procedure",
+   "funder": "DFG with FWF and SNSF",
+   "level": "DE-federal",
+   "programme": "D-A-CH Lead Agency procedure",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.dfg.de",
+   "verified": false
+  },
+  {
+   "id": "dgpuk-annual-prizes",
+   "funder": "DGPuK",
+   "level": "DE-foundation",
+   "programme": "Annual prizes (dissertation, article, etc.)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only",
+    "prize",
+    "travel"
+   ],
+   "source_url": "https://www.dgpuk.de",
+   "verified": false
+  },
+  {
+   "id": "ecrea-doctoral-summer-school-grants",
+   "funder": "ECREA",
+   "level": "international",
+   "programme": "Doctoral Summer School grants",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ecrea.eu/page-18249",
+   "verified": true
+  },
+  {
+   "id": "ecrea-early-career-fee-waivers-and-travel-grants-for-the",
+   "funder": "ECREA / YECREA",
+   "level": "international",
+   "programme": "Early-career fee waivers and travel grants for the European Communication Conference",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "http://yecrea.eu/2026/03/18/yecrea-early-career-fee-waivers-and-travel-grants-for-ecc-2026/",
+   "verified": true
+  },
+  {
+   "id": "eles-ernst-ludwig-ehrlich-studienwerk-promotionsfoerderung",
+   "funder": "ELES Ernst Ludwig Ehrlich Studienwerk",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://eles-studienwerk.de",
+   "verified": false
+  },
+  {
+   "id": "elitenetzwerk-bayern-marianne-plehn-programm",
+   "funder": "Elitenetzwerk Bayern / Studienstiftung",
+   "level": "Bavaria",
+   "programme": "Marianne-Plehn-Programm",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs",
+   "verified": true
+  },
+  {
+   "id": "erc-advanced-grant",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "Advanced Grant (ERC-2027-AdG)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-08-26",
+   "deadlines": [
+    {
+     "date": "2027-08-26",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 2500000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "erc-consolidator-grant",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "Consolidator Grant (ERC-2027-CoG)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-12",
+   "deadlines": [
+    {
+     "date": "2027-01-12",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 2000000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": 5.0,
+    "years_since_phd_max": 15.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "erc-plus",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "ERC Plus (ERC-2027-PLUS, new)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-01",
+   "deadlines": [
+    {
+     "date": "2027-09-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 7000000,
+   "max_duration_months": 84,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "erc-proof-of-concept",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "Proof of Concept (ERC-2027-PoC)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-10",
+   "deadlines": [
+    {
+     "date": "2027-03-10",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 150000,
+   "max_duration_months": 18,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "erc-starting-grant",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "Starting Grant (ERC-2027-StG)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 2000000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": 0.0,
+    "years_since_phd_max": 10.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "erc-synergy-grant",
+   "funder": "European Research Council (ERC)",
+   "level": "EU",
+   "programme": "Synergy Grant (ERC-2027-SyG)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-11",
+   "deadlines": [
+    {
+     "date": "2027-05-11",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 10000000,
+   "max_duration_months": 72,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "eui-max-weber-fellowships",
+   "funder": "European University Institute (EUI)",
+   "level": "EU",
+   "programme": "Max Weber Fellowships (general call)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.eui.eu/apply?id=max-weber-fellowships&subpage=informationForApplicants",
+   "verified": true
+  },
+  {
+   "id": "eui-max-weber-fellowships-externally-funded-fellows",
+   "funder": "European University Institute (EUI)",
+   "level": "EU",
+   "programme": "Max Weber Fellowships - externally funded fellows (ad hoc call)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-31",
+   "deadlines": [
+    {
+     "date": "2027-03-31",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.eui.eu/apply?id=max-weber-fellowships&subpage=informationForApplicants",
+   "verified": true
+  },
+  {
+   "id": "european-commission-cerv-calls",
+   "funder": "European Commission",
+   "level": "EU",
+   "programme": "CERV (Citizens, Equality, Rights and Values) calls",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "european-commission-crea-cross-2027-jourpart-journalism",
+   "funder": "European Commission (Creative Europe, Cross-sectoral/NEWS)",
+   "level": "EU",
+   "programme": "CREA-CROSS-2027-JOURPART Journalism Partnerships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-04",
+   "deadlines": [
+    {
+     "date": "2027-02-04",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 2500000,
+   "max_duration_months": 24,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cross-2027-jourpart_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-crea-cross-2027-medialiteracy-cross",
+   "funder": "European Commission (Creative Europe, Cross-sectoral/NEWS)",
+   "level": "EU",
+   "programme": "CREA-CROSS-2027-MEDIALITERACY Cross-border Media Literacy",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CROSS-2027-MEDIALITERACY",
+   "verified": true
+  },
+  {
+   "id": "european-commission-dsa-article-40-vetted-researcher-data",
+   "funder": "European Commission / Digital Services Coordinators",
+   "level": "EU",
+   "programme": "DSA Article 40 vetted-researcher data access (non-monetary)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "phd"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://algorithmic-transparency.ec.europa.eu/news/faqs-dsa-data-access-researchers-2025-07-03_en",
+   "verified": true
+  },
+  {
+   "id": "european-commission-edmo-hubs",
+   "funder": "European Commission (Digital Europe)",
+   "level": "EU",
+   "programme": "EDMO hubs (DIGITAL-...-EDMO topics)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "european-commission-fp10",
+   "funder": "European Commission",
+   "level": "EU",
+   "programme": "FP10 (Horizon Europe successor, 2028-2034)",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://martel-innovate.com/news/2026/06/30/eu-council-fp10-horizon-europe-2028-2034/",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-01",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-01 Countering radicalisation, extremism, hate speech, polarisation",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 3500000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-02-05-08",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-02 / -05 / -08 (rights under autocracy; development aid and governance; human rights and EU values)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://iuk-business-connect.org.uk/opportunities/horizon-europe-2026-27-culture-creativity-and-inclusive-society-cluster-2/",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-03",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-03 Student and family civic engagement",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 4000000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-04-impact",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-04 Impact of AI, cyberviolence and deepfakes on equality and democracy",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 4000000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-06-user",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-06 User-focused solutions to support news media freedom",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 4000000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-01-democracy-07-role",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-01-DEMOCRACY-07 Role of private companies in democracy",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-09-23",
+   "deadlines": [
+    {
+     "date": "2027-09-23",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 4000000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-horizon-cl2-2027-02-democracy-09-two",
+   "funder": "European Commission (Horizon Europe Cluster 2)",
+   "level": "EU",
+   "programme": "HORIZON-CL2-2027-02-DEMOCRACY-09-two-stage Open topic: reinvigorating and shielding European democracy",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-04",
+   "deadlines": [
+    {
+     "date": "2027-05-04",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 3700000,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
+   "verified": true
+  },
+  {
+   "id": "european-commission-jean-monnet-chair",
+   "funder": "European Commission (Erasmus+, EACEA)",
+   "level": "EU",
+   "programme": "Jean Monnet Chair (ERASMUS-JMO-2027-CHAIR)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-03",
+   "deadlines": [
+    {
+     "date": "2027-02-03",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.fundingprogrammesportal.gov.cy/en/call/erasmus-jmo-2027-chair-en-2026/",
+   "verified": true
+  },
+  {
+   "id": "european-commission-jean-monnet-modules",
+   "funder": "European Commission (Erasmus+, EACEA)",
+   "level": "EU",
+   "programme": "Jean Monnet Modules (ERASMUS-JMO-2027-MODULE, -HEI-TCH-RSCH-MODULE)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-03",
+   "deadlines": [
+    {
+     "date": "2027-02-03",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+   "verified": true
+  },
+  {
+   "id": "evangelisches-studienwerk-villigst-promotionsfoerderung",
+   "funder": "Evangelisches Studienwerk Villigst",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.evstudienwerk.de",
+   "verified": false
+  },
+  {
+   "id": "fazit-stiftung-doctoral-support",
+   "funder": "FAZIT-STIFTUNG",
+   "level": "DE-foundation",
+   "programme": "Doctoral support (scholarships, printing, travel)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship",
+    "travel"
+   ],
+   "source_url": "https://blogs.fau.de/wisofoerderausschreibungen/kategorie/03-nachwuchsfoerderung/3-2-stipendien",
+   "verified": true
+  },
+  {
+   "id": "friedrich-ebert-stiftung-promotionsfoerderung",
+   "funder": "Friedrich-Ebert-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.fes.de",
+   "verified": false
+  },
+  {
+   "id": "friedrich-naumann-stiftung-promotionsfoerderung",
+   "funder": "Friedrich-Naumann-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.freiheit.org/de/bewirb-dich-jetzt-fuer-ein-stipendium-der-friedrich-naumann-stiftung",
+   "verified": true
+  },
+  {
+   "id": "fritz-thyssen-stiftung-postdoctoral-stipends",
+   "funder": "Fritz Thyssen Stiftung",
+   "level": "DE-foundation",
+   "programme": "Postdoctoral stipends",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "verified": false
+  },
+  {
+   "id": "fritz-thyssen-stiftung-research-projects",
+   "funder": "Fritz Thyssen Stiftung",
+   "level": "DE-foundation",
+   "programme": "Research projects",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-01",
+   "deadlines": [
+    {
+     "date": "2027-02-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
+   "verified": true
+  },
+  {
+   "id": "fritz-thyssen-stiftung-small-research-conferences",
+   "funder": "Fritz Thyssen Stiftung",
+   "level": "DE-foundation",
+   "programme": "Small research conferences",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
+   "verified": true
+  },
+  {
+   "id": "fritz-thyssen-stiftung-thyssenlesezeit",
+   "funder": "Fritz Thyssen Stiftung",
+   "level": "DE-foundation",
+   "programme": "ThyssenLesezeit",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-07-31",
+   "deadlines": [
+    {
+     "date": "2027-07-31",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
+   "verified": true
+  },
+  {
+   "id": "gerda-henkel-stiftung-forschungsprojekte",
+   "funder": "Gerda Henkel Stiftung",
+   "level": "DE-foundation",
+   "programme": "Forschungsprojekte (research projects)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-25",
+   "deadlines": [
+    {
+     "date": "2027-05-25",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.gerda-henkel-stiftung.de/forschungsprojekte",
+   "verified": true
+  },
+  {
+   "id": "gerda-henkel-stiftung-forschungsstipendium",
+   "funder": "Gerda Henkel Stiftung",
+   "level": "DE-foundation",
+   "programme": "Forschungsstipendium (research fellowship)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-25",
+   "deadlines": [
+    {
+     "date": "2027-05-25",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 8.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.gerda-henkel-stiftung.de/forschungsprojekte",
+   "verified": true
+  },
+  {
+   "id": "gerda-henkel-stiftung-promotionsstipendium",
+   "funder": "Gerda Henkel Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsstipendium (PhD scholarship)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-25",
+   "deadlines": [
+    {
+     "date": "2027-05-25",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.gerda-henkel-stiftung.de/forschungsprojekte",
+   "verified": true
+  },
+  {
+   "id": "gerda-henkel-stiftung-sonderprogramme-demokratie-and",
+   "funder": "Gerda Henkel Stiftung",
+   "level": "DE-foundation",
+   "programme": "Sonderprogramme 'Demokratie' and 'Sicherheit, Gesellschaft & Staat'",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.gerda-henkel-stiftung.de/forschungsprojekte",
+   "verified": true
+  },
+  {
+   "id": "hanns-seidel-stiftung-promotionsfoerderung",
+   "funder": "Hanns-Seidel-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.hss.de",
+   "verified": false
+  },
+  {
+   "id": "hans-boeckler-stiftung-promotionsfoerderung-and",
+   "funder": "Hans-Boeckler-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung and Promotionskollegs",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.boeckler.de",
+   "verified": false
+  },
+  {
+   "id": "hans-boeckler-stiftung-research-funding",
+   "funder": "Hans-Boeckler-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Research funding (work, co-determination)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.boeckler.de",
+   "verified": false
+  },
+  {
+   "id": "heinrich-boell-stiftung-promotionsstipendium",
+   "funder": "Heinrich-Boell-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsstipendium",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-01",
+   "deadlines": [
+    {
+     "date": "2027-03-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.boell.de/de/stipendium-promotion",
+   "verified": true
+  },
+  {
+   "id": "hiig-internet-and-society-fellowship",
+   "funder": "Alexander von Humboldt Institut fuer Internet und Gesellschaft (HIIG)",
+   "level": "DE-foundation",
+   "programme": "Internet and Society Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.hiig.de/call-for-applications-fellowship-2026/",
+   "verified": true
+  },
+  {
+   "id": "hwk-academic-fellowships",
+   "funder": "Hanse-Wissenschaftskolleg (HWK)",
+   "level": "DE-foundation",
+   "programme": "Academic fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://uni-tuebingen.de/forschung/service/forschungsfoerdernachrichten/ausschreibungen/sozialwissenschaften/newsfullview-sozialwiss/article/the-hanse-wissenschaftskollegs-call-academic-call-and-call-for-the-arts-2026/",
+   "verified": true
+  },
+  {
+   "id": "iamcr-grants-and-awards",
+   "funder": "IAMCR",
+   "level": "international",
+   "programme": "Grants and awards",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://iamcr.org",
+   "verified": false
+  },
+  {
+   "id": "ica-book-awards-2027",
+   "funder": "International Communication Association (ICA)",
+   "level": "international",
+   "programme": "ICA Book Awards 2027 (Outstanding Book, Fellows Book Award)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-20",
+   "deadlines": [
+    {
+     "date": "2027-01-20",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only",
+    "prize"
+   ],
+   "source_url": "https://www.icahdq.org/page/Awards",
+   "verified": true
+  },
+  {
+   "id": "ica-fellows-nomination",
+   "funder": "International Communication Association (ICA)",
+   "level": "international",
+   "programme": "ICA Fellows nomination",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "nomination-only"
+   ],
+   "source_url": "https://www.icahdq.org/page/FellowsNomination",
+   "verified": false
+  },
+  {
+   "id": "institute-for-advanced-study-princeton-school-of-social",
+   "funder": "Institute for Advanced Study Princeton, School of Social Science",
+   "level": "international",
+   "programme": "Memberships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.ias.edu",
+   "verified": false
+  },
+  {
+   "id": "joachim-herz-stiftung-add-on-fellowships-for",
+   "funder": "Joachim Herz Stiftung",
+   "level": "DE-foundation",
+   "programme": "Add-on Fellowships for Interdisciplinary Science",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 40000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "konrad-adenauer-stiftung-promotionsfoerderung",
+   "funder": "Konrad-Adenauer-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://blogs.fau.de/wisofoerderausschreibungen/kategorie/03-nachwuchsfoerderung/3-2-stipendien",
+   "verified": false
+  },
+  {
+   "id": "landesanstalt-fuer-medien-nrw-commissioned-research",
+   "funder": "Landesanstalt fuer Medien NRW",
+   "level": "DE-foundation",
+   "programme": "Commissioned research (tenders)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "leibniz-institut-fuer-medienforschung-hans-bredow-institut",
+   "funder": "Leibniz-Institut fuer Medienforschung | Hans-Bredow-Institut",
+   "level": "DE-foundation",
+   "programme": "Visiting researchers",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "lmu-frauenbeauftragte-bayerische-gleichstellungsfoerderung",
+   "funder": "LMU Frauenbeauftragte / StMWK",
+   "level": "LMU",
+   "programme": "Bayerische Gleichstellungsfoerderung (BGF) stipends",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": "women",
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.lmu.de/frauenbeauftragte/de/foerdermoeglichkeiten/bayerische-gleichstellungsfoerderung/",
+   "verified": true
+  },
+  {
+   "id": "lmu-frauenbeauftragte-protected-time-4-research",
+   "funder": "LMU Frauenbeauftragte",
+   "level": "LMU",
+   "programme": "Protected Time 4 Research",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": "women",
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/frauenbeauftragte/de/foerdermoeglichkeiten/protected-time/",
+   "verified": true
+  },
+  {
+   "id": "lmu-graduate-center-lmu-completion-grant",
+   "funder": "LMU Graduate Center",
+   "level": "LMU",
+   "programme": "LMU Completion Grant (Abschlussstipendium)",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.lmu.de/graduatecenter/en/funding/lmu-completion-grant/",
+   "verified": true
+  },
+  {
+   "id": "lmu-graduate-center-lmu-reisefoerderung",
+   "funder": "LMU Graduate Center",
+   "level": "LMU",
+   "programme": "LMU Reisefoerderung (Travel Grant)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-15",
+   "deadlines": [
+    {
+     "date": "2027-03-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www.lmu.de/graduatecenter/de/foerderung/lmu-reisefoerderung/",
+   "verified": true
+  },
+  {
+   "id": "lmu-international-cambridge-lmu-strategic-partnership",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "Cambridge-LMU Strategic Partnership",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-cambridge-strategic-partnership/",
+   "verified": false
+  },
+  {
+   "id": "lmu-international-chan-partnership-call-2026",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "'chan' partnership call 2026",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/chan-call-for-applications-2026.pdf",
+   "verified": false
+  },
+  {
+   "id": "lmu-international-lmu-ntu-joint-seed-funding",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "LMU-NTU Joint Seed Funding",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-ntu-joint-seed-funding/",
+   "verified": false
+  },
+  {
+   "id": "lmu-international-lmu-nyu-research-cooperation-program",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "LMU-NYU Research Cooperation Program",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://lmu.de/en/about-lmu/international-network/lmu-nyu-research-cooperation-program/",
+   "verified": true
+  },
+  {
+   "id": "lmu-international-lmu-stellenbosch-university-seed-funding",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "LMU-Stellenbosch University seed funding",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-su-call-for-applications-2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "lmu-international-lmu-uc-berkeley-research-in-the-humanities",
+   "funder": "LMU International",
+   "level": "LMU",
+   "programme": "LMU-UC Berkeley Research in the Humanities",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-ucb-call-2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "lmu-research-fellowships",
+   "funder": "LMU (MSCA COFUND)",
+   "level": "LMU",
+   "programme": "LMU Research Fellowships",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.lmu.de/de/die-lmu/die-lmu-auf-einen-blick/auszeichnungen/exzellenzstrategie/exzellenzuniversitaet/attraktive-karrierewege/lmu-research-fellowships/",
+   "verified": true
+  },
+  {
+   "id": "lmuexcellent-investment-fund",
+   "funder": "LMUexcellent",
+   "level": "LMU",
+   "programme": "Investment Fund",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/awards/excellence-strategy/university-of-excellence/index.html",
+   "verified": true
+  },
+  {
+   "id": "lmuexcellent-junior-researcher-fund",
+   "funder": "LMUexcellent",
+   "level": "LMU",
+   "programme": "Junior Researcher Fund",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/awards/excellence-strategy/university-of-excellence/index.html",
+   "verified": true
+  },
+  {
+   "id": "lmuexcellent-knowledge-transfer-fund",
+   "funder": "LMUexcellent",
+   "level": "LMU",
+   "programme": "Knowledge Transfer Fund",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/awards/excellence-strategy/university-of-excellence/index.html",
+   "verified": true
+  },
+  {
+   "id": "lmuexcellent-postdoc-support-fund",
+   "funder": "LMUexcellent / Faculty of Social Sciences",
+   "level": "LMU",
+   "programme": "Postdoc Support Fund (faculty-run calls)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.lmu.de/en/about-lmu/working-at-lmu/academic-careers/funding-opportunities/",
+   "verified": true
+  },
+  {
+   "id": "meta-research-awards-rfps",
+   "funder": "Meta",
+   "level": "international",
+   "programme": "Research awards / RFPs",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://research.facebook.com/research-awards/",
+   "verified": false
+  },
+  {
+   "id": "msca-citizens",
+   "funder": "European Commission (MSCA)",
+   "level": "EU",
+   "programme": "MSCA & Citizens (European Researchers' Night)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "verified": false
+  },
+  {
+   "id": "msca-cofund",
+   "funder": "European Commission (MSCA)",
+   "level": "EU",
+   "programme": "MSCA COFUND",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "verified": false
+  },
+  {
+   "id": "msca-doctoral-networks",
+   "funder": "European Commission (MSCA)",
+   "level": "EU",
+   "programme": "MSCA Doctoral Networks",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "verified": false
+  },
+  {
+   "id": "msca-postdoctoral-fellowships",
+   "funder": "European Commission (MSCA)",
+   "level": "EU",
+   "programme": "MSCA Postdoctoral Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 8.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.nks-msc.de/en/MSCA-call-for-Postdoctoral-Fellowships-PF-2026-open-2774.html",
+   "verified": true
+  },
+  {
+   "id": "msca-staff-exchanges",
+   "funder": "European Commission (MSCA)",
+   "level": "EU",
+   "programme": "MSCA Staff Exchanges",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "verified": false
+  },
+  {
+   "id": "munich-fellowships-for-senior-researchers",
+   "funder": "Carl Friedrich von Siemens Stiftung (Munich)",
+   "level": "DE-foundation",
+   "programme": "Fellowships for senior researchers",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship",
+    "nomination-only"
+   ],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "norface-transnational-ssh-calls",
+   "funder": "NORFACE / CHANSE",
+   "level": "international",
+   "programme": "Transnational SSH calls (e.g. 'Transformations: Social and Cultural Dynamics in the Digital Age')",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.norface.net/content-type/news/",
+   "verified": false
+  },
+  {
+   "id": "otto-brenner-stiftung-commissioned-media-journalism-studies",
+   "funder": "Otto Brenner Stiftung",
+   "level": "DE-foundation",
+   "programme": "Commissioned media/journalism studies (OBS-Arbeitshefte)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "rosa-luxemburg-stiftung-promotionsfoerderung",
+   "funder": "Rosa-Luxemburg-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.rosalux.de",
+   "verified": false
+  },
+  {
+   "id": "rudolf-augstein-stiftung-journalism-and-media-projects",
+   "funder": "Rudolf Augstein Stiftung",
+   "level": "DE-foundation",
+   "programme": "Journalism and media projects",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "russell-sage-foundation-visiting-scholars",
+   "funder": "Russell Sage Foundation",
+   "level": "international",
+   "programme": "Visiting Scholars",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.russellsage.org",
+   "verified": false
+  },
+  {
+   "id": "schoepflin-stiftung-journalism-and-democracy-programmes",
+   "funder": "Schoepflin Stiftung",
+   "level": "DE-foundation",
+   "programme": "Journalism and democracy programmes",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "",
+   "verified": false
+  },
+  {
+   "id": "ssrc-social-media-and-democracy-research-grants",
+   "funder": "Social Science Research Council (SSRC)",
+   "level": "international",
+   "programme": "Social Media and Democracy Research Grants",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.ssrc.org/programs/social-data-initiative/social-media-and-democracy-research-grants/",
+   "verified": true
+  },
+  {
+   "id": "stiftung-der-deutschen-wirtschaft-promotionsfoerderung",
+   "funder": "Stiftung der Deutschen Wirtschaft (sdw)",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.sdw.org",
+   "verified": false
+  },
+  {
+   "id": "stiftung-mercator-project-funding",
+   "funder": "Stiftung Mercator",
+   "level": "DE-foundation",
+   "programme": "Project funding",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "verified": false
+  },
+  {
+   "id": "stmwk-junior-research-groups",
+   "funder": "Elitenetzwerk Bayern (StMWK)",
+   "level": "Bavaria",
+   "programme": "Junior Research Groups",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 72,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs",
+   "verified": true
+  },
+  {
+   "id": "studienstiftung-des-deutschen-volkes-promotionsfoerderung",
+   "funder": "Studienstiftung des deutschen Volkes",
+   "level": "DE-foundation",
+   "programme": "Promotionsfoerderung",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.studienstiftung.de",
+   "verified": false
+  },
+  {
+   "id": "tiktok-research-api-access",
+   "funder": "TikTok",
+   "level": "international",
+   "programme": "Research API access (non-monetary)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://developers.tiktok.com/products/research-api/",
+   "verified": false
+  },
+  {
+   "id": "uppsala-fellowships",
+   "funder": "SCAS (Uppsala)",
+   "level": "international",
+   "programme": "Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.swedishcollegium.se",
+   "verified": false
+  },
+  {
+   "id": "volkswagenstiftung-change-fellowship",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Change! Fellowship",
+   "status": "closed",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://news.uni-goettingen.de/gauss-career/2026/03/14/volkswagen-foundation-change-fellowship-apply-by-16-april-2026-qa-sessions-on-30-march-and-10-april-2026/",
+   "verified": true
+  },
+  {
+   "id": "volkswagenstiftung-momentum",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Momentum",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 1000000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offers",
+   "verified": false
+  },
+  {
+   "id": "volkswagenstiftung-opus-magnum",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Opus Magnum",
+   "status": "paused",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offers",
+   "verified": false
+  },
+  {
+   "id": "volkswagenstiftung-pioneering-research",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Pioneering Research ('Exploring the Unknown Unknown')",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 1300000,
+   "max_duration_months": 60,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://researchradar.at/grants/vw-pioneering-research?lang=en",
+   "verified": true
+  },
+  {
+   "id": "volkswagenstiftung-scoping-workshops",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Scoping Workshops",
+   "status": "closed",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [],
+   "source_url": "https://news.uni-goettingen.de/gauss-career/2026/03/14/volkswagen-foundation-change-fellowship-apply-by-16-april-2026-qa-sessions-on-30-march-and-10-april-2026/",
+   "verified": true
+  },
+  {
+   "id": "weizenbaum-institut-affiliated-distinguished-fellowships",
+   "funder": "Weizenbaum-Institut",
+   "level": "DE-foundation",
+   "programme": "Affiliated / Distinguished Fellowships",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.weizenbaum-institut.de/en/institute/work-and-career/fellowships/",
+   "verified": true
+  },
+  {
+   "id": "wiko-early-career-fellowships-humanities-social-sciences",
+   "funder": "Wissenschaftskolleg zu Berlin (Wiko)",
+   "level": "DE-foundation",
+   "programme": "Early Career Fellowships, Humanities & Social Sciences",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 10,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://opportunitydesk.org/2026/07/30/wissenschaftskolleg-zu-berlin-early-career-fellowships-in-the-humanities-and-social-sciences-2027-2028/",
+   "verified": true
+  },
+  {
+   "id": "zemki-universitaet-bremen-visiting-research-fellowship",
+   "funder": "ZeMKI, Universitaet Bremen",
+   "level": "DE-foundation",
+   "programme": "Visiting Research Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://zemki.uni-bremen.de/en/call-for-applications-zemki-visiting-research-fellowship-2026",
+   "verified": true
+  }
+ ]
 }
