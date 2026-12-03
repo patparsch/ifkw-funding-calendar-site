@@ -1,7 +1,7 @@
 {
  "schema_version": 3,
- "updated": "2026-12-03 10:15:19",
- "count": 162,
+ "updated": "2026-12-03 15:14:14",
+ "count": 196,
  "calls": [
   {
    "id": "akademie-der-wissenschaften-zu-goettingen-hannah-arendt",
@@ -459,6 +459,53 @@
    "verified": true
   },
   {
+   "id": "alexander-von-humboldt-stiftung-reimar-luest-prize",
+   "funder": "Alexander von Humboldt-Stiftung",
+   "level": "DE-federal",
+   "programme": "Reimar Luest Prize (nomination, incoming HSS scholars)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 80000,
+   "max_duration_months": null,
+   "career_stages": [
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "nominee",
+    "phd_status": "yes",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "abroad",
+    "nomination_only": true,
+    "verified": "partial",
+    "source_url": "https://www.uni-regensburg.de/bayhost/foerderung-und-stipendien/externe-foerderprogramme/aktuelle-ausschreibungen"
+   },
+   "tags": [
+    "nomination-only",
+    "prize"
+   ],
+   "source_url": "https://www.humboldt-foundation.de/bewerben/foerderprogramme/reimar-luest-preis",
+   "verified": true
+  },
+  {
    "id": "alexander-von-humboldt-stiftung-sofja-kovalevskaja-award",
    "funder": "Alexander von Humboldt-Stiftung",
    "level": "DE-federal",
@@ -504,6 +551,111 @@
     "prize"
    ],
    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/sofja-kovalevskaja-award",
+   "verified": false
+  },
+  {
+   "id": "alfried-krupp-wissenschaftskolleg-greifswald-junior",
+   "funder": "Alfried Krupp Wissenschaftskolleg Greifswald",
+   "level": "DE-foundation",
+   "programme": "Junior Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-08-31",
+   "deadlines": [
+    {
+     "date": "2027-08-31",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.wiko-greifswald.de/en/fellows/alfried-krupp-fellowships-2/call-for-tender-fellowship-2027/2028/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.wiko-greifswald.de/en/fellows/alfried-krupp-fellowships-2/call-for-tender-fellowship-2027/2028/",
+   "verified": false
+  },
+  {
+   "id": "alfried-krupp-wissenschaftskolleg-greifswald-senior",
+   "funder": "Alfried Krupp Wissenschaftskolleg Greifswald",
+   "level": "DE-foundation",
+   "programme": "Senior Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-08-31",
+   "deadlines": [
+    {
+     "date": "2027-08-31",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.wiko-greifswald.de/en/fellows/alfried-krupp-fellowships-2/call-for-tender-fellowship-2027/2028/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.wiko-greifswald.de/en/fellows/alfried-krupp-fellowships-2/call-for-tender-fellowship-2027/2028/",
    "verified": false
   },
   {
@@ -554,6 +706,52 @@
    ],
    "source_url": "https://nias.knaw.nl",
    "verified": false
+  },
+  {
+   "id": "aoir-dissertation-award",
+   "funder": "Association of Internet Researchers (AoIR)",
+   "level": "international",
+   "programme": "Dissertation Award",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://aoir.org/awards/dissertation-award/"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://aoir.org/awards/dissertation-award/",
+   "verified": true
   },
   {
    "id": "avicenna-studienwerk-promotionsfoerderung",
@@ -703,6 +901,59 @@
    "tags": [],
    "source_url": "https://badw.de/fileadmin/akademie/jungeskolleg/ausschreibung/Ausschreibung-Junges-Kolleg-2027.pdf",
    "verified": true
+  },
+  {
+   "id": "bayerische-amerika-akademie-reisestipendium",
+   "funder": "Bayerische Amerika-Akademie",
+   "level": "Bavaria",
+   "programme": "Reisestipendium (travel grant for US research stay)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-24",
+   "deadlines": [
+    {
+     "date": "2027-05-24",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
+   "max_amount_eur": 1500,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "candidate",
+    "phd_window_status": "not_applicable",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "bavaria",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.mystipendium.de/stipendien/bayerische-amerika-akademie-reisestipendien"
+   },
+   "tags": [
+    "fellowship",
+    "travel"
+   ],
+   "source_url": "https://www.mystipendium.de/stipendien/bayerische-amerika-akademie-reisestipendien",
+   "verified": false
   },
   {
    "id": "bayerische-forschungsstiftung-collaborative-industry",
@@ -944,6 +1195,60 @@
    "tags": [],
    "source_url": "https://www.bayfor.org/en/research-funding/bayintan.php",
    "verified": false
+  },
+  {
+   "id": "berkman-klein-center-harvard-university-fellowship-open",
+   "funder": "Berkman Klein Center, Harvard University",
+   "level": "international",
+   "programme": "Fellowship open call 2027-28",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-08",
+   "deadlines": [
+    {
+     "date": "2027-01-08",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "by_start",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://cyber.harvard.edu/page/open-call-fellowship-applications-2027-2028"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://cyber.harvard.edu/page/open-call-fellowship-applications-2027-2028",
+   "verified": true
   },
   {
    "id": "bidt-graduate-center-doctoral-track",
@@ -1271,6 +1576,58 @@
    "verified": true
   },
   {
+   "id": "bmftr-generative-ki-als-gegenstand-der-geistes-und",
+   "funder": "BMFTR",
+   "level": "DE-federal",
+   "programme": "Generative KI als Gegenstand der Geistes- und Sozialwissenschaften (Bekanntmachung 25.08.2026)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2028-05-31",
+   "deadlines": [
+    {
+     "date": "2028-05-31",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.fernuni-hagen.de/forschung/docs/260901_newsletter.pdf"
+   },
+   "tags": [],
+   "source_url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/08/2026-08-25-bekanntmachung-ki-gsw.html",
+   "verified": true
+  },
+  {
    "id": "bmftr-ssh-bekanntmachungen-under-framework-orientierung",
    "funder": "BMFTR",
    "level": "DE-federal",
@@ -1364,6 +1721,53 @@
    "verified": false
   },
   {
+   "id": "btha-funding-programmes",
+   "funder": "Bayerisch-Tschechische Hochschulagentur (BTHA)",
+   "level": "Bavaria",
+   "programme": "Funding programmes (Bavarian-Czech projects, schools, mobility grants)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "bavaria",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://mzv.gov.cz/berlin/de/kultur_medien_schulwesen_bohemistik/schulwesen/einladung_zur_online_veranstaltung_za.html"
+   },
+   "tags": [],
+   "source_url": "https://www.btha.cz/de/",
+   "verified": false
+  },
+  {
    "id": "bundeszentrale-fuer-politische-bildung-demokratie-im-netz-2",
    "funder": "Bundeszentrale fuer politische Bildung (bpb)",
    "level": "DE-federal",
@@ -1408,6 +1812,55 @@
    "tags": [],
    "source_url": "https://www.bpb.de/die-bpb/foerderung/foerdermoeglichkeiten/578357/demokratie-im-netz-2-0/",
    "verified": true
+  },
+  {
+   "id": "cais-college-fellowships-and-working-groups",
+   "funder": "Center for Advanced Internet Studies (CAIS), Bochum",
+   "level": "DE-foundation",
+   "programme": "CAIS College fellowships (research sabbaticals) and working groups",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "phd",
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "no",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://fundit.fr/en/calls/cais-fellowships"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.cais-research.de/en/cais-college/fellowships/",
+   "verified": false
   },
   {
    "id": "casbs-residential-fellowships",
@@ -1596,6 +2049,55 @@
     "fellowship"
    ],
    "source_url": "https://www.cas.lmu.de/en/programs/visiting-fellowships/call-for-applications/",
+   "verified": false
+  },
+  {
+   "id": "collegium-helveticum-early-career-fellowship",
+   "funder": "Collegium Helveticum (ETH Zurich)",
+   "level": "international",
+   "programme": "Early-Career Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [
+    "phd",
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "no",
+    "source_url": "https://www.b-tu.de/en/fakultaet2/news/view/30906-early-career-fellowship-collegium-helveticum"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://collegium.ethz.ch/fellowships/early-career-fellowship",
    "verified": false
   },
   {
@@ -2265,6 +2767,62 @@
    },
    "tags": [],
    "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-59",
+   "verified": true
+  },
+  {
+   "id": "dfg-communicator-preis",
+   "funder": "DFG / Stifterverband",
+   "level": "DE-federal",
+   "programme": "Communicator-Preis (science communication award)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [
+    {
+     "date": "2027-08-02",
+     "kind": "opens",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 50000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "phd"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/prizes/communicator-award"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/prizes/communicator-award",
    "verified": true
   },
   {
@@ -3113,6 +3671,142 @@
    "verified": false
   },
   {
+   "id": "dfh-cotutelle-de-these-support",
+   "funder": "Deutsch-Franzoesische Hochschule (DFH)",
+   "level": "international",
+   "programme": "Cotutelle de these support",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 4000,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "candidate",
+    "phd_window_status": "not_applicable",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany_or_abroad",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/outgoings/Dateien_fuer_Website/Ausschreibung_Cotutelle-de-these_2024.pdf"
+   },
+   "tags": [],
+   "source_url": "https://www.dfh-ufa.org",
+   "verified": true
+  },
+  {
+   "id": "dfh-deutsch-franzoesische-doktorandenkollegs",
+   "funder": "Deutsch-Franzoesische Hochschule (DFH)",
+   "level": "international",
+   "programme": "Deutsch-Franzoesische Doktorandenkollegs (DFDK)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 48,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "institution",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.uni-passau.de/fileadmin/dokumente/internationales/auslandsamt/outgoings/Dateien_fuer_Website/D_dfh-ufa_Ausschreibung_DFDK_2026-2029.pdf"
+   },
+   "tags": [],
+   "source_url": "https://www.dfh-ufa.org/informationen-fuer/doktoranden/deutsch-franzoesische-doktorandenkollegs",
+   "verified": false
+  },
+  {
+   "id": "dgof-gor-thesis-award",
+   "funder": "Deutsche Gesellschaft fuer Online-Forschung (DGOF)",
+   "level": "DE-foundation",
+   "programme": "GOR Thesis Award",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 500,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "no",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.gor.de/thesis.html"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://www.gor.de/thesis.html",
+   "verified": true
+  },
+  {
    "id": "dgpuk-annual-prizes",
    "funder": "DGPuK",
    "level": "DE-foundation",
@@ -3160,6 +3854,252 @@
    ],
    "source_url": "https://www.dgpuk.de",
    "verified": false
+  },
+  {
+   "id": "dgpuk-foerderpreis-der-fachgruppe-wissenschaftskommunikation",
+   "funder": "DGPuK",
+   "level": "DE-foundation",
+   "programme": "Foerderpreis der Fachgruppe Wissenschaftskommunikation",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 1600,
+   "max_duration_months": 12,
+   "career_stages": [
+    "phd",
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "no",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "excluded",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "unclear",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.dgpuk.de/sites/default/files/downloads/CfP_F%C3%B6rderpreisFGWissKomm2027.pdf"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://www.dgpuk.de/sites/default/files/downloads/CfP_F%C3%B6rderpreisFGWissKomm2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "die-junge-akademie-zuwahl",
+   "funder": "Die Junge Akademie (BBAW / Leopoldina)",
+   "level": "DE-foundation",
+   "programme": "Zuwahl (membership call)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 60,
+   "career_stages": [
+    "postdoc",
+    "independent_pi"
+   ],
+   "career_stages_unclear": [
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": 3.0,
+    "years_since_phd_max": 7.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.diejungeakademie.de/en/mitglied-werden"
+   },
+   "tags": [],
+   "source_url": "https://www.diejungeakademie.de/en/mitglied-werden",
+   "verified": true
+  },
+  {
+   "id": "dsf-internationale-fachtagung",
+   "funder": "Bundesstiftung Friedensforschung (DSF)",
+   "level": "DE-foundation",
+   "programme": "Internationale Fachtagung (conference funding)",
+   "status": "active",
+   "deadline_kind": "always_open",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 20000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB2_Leitfaden-Int-Fachtagung_2026.pdf"
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB2_Leitfaden-Int-Fachtagung_2026.pdf",
+   "verified": true
+  },
+  {
+   "id": "dsf-pilotprojekt",
+   "funder": "Bundesstiftung Friedensforschung (DSF)",
+   "level": "DE-foundation",
+   "programme": "Pilotprojekt (exploratory project)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-02",
+   "deadlines": [
+    {
+     "date": "2027-05-02",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 75000,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "no_limit",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB1_Leitfaden_Pilotprojekt.pdf"
+   },
+   "tags": [],
+   "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB1_Leitfaden_Pilotprojekt.pdf",
+   "verified": true
+  },
+  {
+   "id": "dsf-profilprojekt",
+   "funder": "Bundesstiftung Friedensforschung (DSF)",
+   "level": "DE-foundation",
+   "programme": "Profilprojekt (research project)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-05-02",
+   "deadlines": [
+    {
+     "date": "2027-05-02",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 190000,
+   "max_duration_months": 30,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "no_limit",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB1_Guidelines_Profile-Project.pdf"
+   },
+   "tags": [],
+   "source_url": "https://bundesstiftung-friedensforschung.de/wp-content/uploads/2026/04/FB1_Guidelines_Profile-Project.pdf",
+   "verified": true
   },
   {
    "id": "ecrea-doctoral-summer-school-grants",
@@ -3764,6 +4704,58 @@
     "fellowship"
    ],
    "source_url": "https://www.eui.eu/apply?id=max-weber-fellowships&subpage=informationForApplicants",
+   "verified": true
+  },
+  {
+   "id": "euprera-phd-award-for-excellent-doctoral-thesis",
+   "funder": "EUPRERA",
+   "level": "international",
+   "programme": "PhD Award for Excellent Doctoral Thesis",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-15",
+   "deadlines": [
+    {
+     "date": "2027-03-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 500,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 2.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://euprera.org/what-we-do/awards/euprera-phd-award-for-excellent-doctoral-thesis/"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://euprera.org/what-we-do/awards/euprera-phd-award-for-excellent-doctoral-thesis/",
    "verified": true
   },
   {
@@ -4640,6 +5632,54 @@
    "verified": true
   },
   {
+   "id": "fias-fellowships",
+   "funder": "French Institutes for Advanced Study (FIAS)",
+   "level": "international",
+   "programme": "FIAS fellowships (Paris IAS and six other IAS)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 10,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": 2.0,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.paris-iea.fr/en/apply/calls-for-applications/fias-call-for-applications-2027-2028"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.paris-iea.fr/en/apply/calls-for-applications/fias-call-for-applications-2027-2028",
+   "verified": true
+  },
+  {
    "id": "friedrich-ebert-stiftung-promotionsfoerderung",
    "funder": "Friedrich-Ebert-Stiftung",
    "level": "DE-foundation",
@@ -5170,6 +6210,52 @@
    "verified": true
   },
   {
+   "id": "gif-nexus-young-investigator-and-collaborative-grants",
+   "funder": "German-Israeli Foundation (GIF)",
+   "level": "international",
+   "programme": "GIF Nexus: Young Investigator and Collaborative Grants",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": 300000,
+   "max_duration_months": 36,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 8.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://research-authority.tau.ac.il/grants/9703"
+   },
+   "tags": [],
+   "source_url": "https://www.gif.org.il/programs/programs-gif-2026/",
+   "verified": true
+  },
+  {
    "id": "hanns-seidel-stiftung-promotionsfoerderung",
    "funder": "Hanns-Seidel-Stiftung",
    "level": "DE-foundation",
@@ -5634,6 +6720,173 @@
    "verified": false
   },
   {
+   "id": "ifk-vienna-junior-fellowship",
+   "funder": "ifk Vienna (Internationales Forschungszentrum Kulturwissenschaften)",
+   "level": "international",
+   "programme": "Junior Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-24",
+   "deadlines": [
+    {
+     "date": "2027-01-24",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "candidate",
+    "phd_window_status": "not_applicable",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://ifk.ac.at/calls-en.html"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://ifk.ac.at/calls-en.html",
+   "verified": true
+  },
+  {
+   "id": "ifk-vienna-research-fellowship",
+   "funder": "ifk Vienna (Internationales Forschungszentrum Kulturwissenschaften)",
+   "level": "international",
+   "programme": "Research Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-07-04",
+   "deadlines": [
+    {
+     "date": "2027-05-03",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-04",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://ifk.ac.at/call/ifk-research-fellowship/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://ifk.ac.at/call/ifk-research-fellowship/",
+   "verified": true
+  },
+  {
+   "id": "ifk-vienna-senior-fellowship",
+   "funder": "ifk Vienna (Internationales Forschungszentrum Kulturwissenschaften)",
+   "level": "international",
+   "programme": "Senior Fellowship",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-07-04",
+   "deadlines": [
+    {
+     "date": "2027-05-03",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-04",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "abroad",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://ifk.ac.at/call/ifk-senior-fellowship/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://ifk.ac.at/call/ifk-senior-fellowship/",
+   "verified": true
+  },
+  {
    "id": "institute-for-advanced-study-princeton-school-of-social",
    "funder": "Institute for Advanced Study Princeton, School of Social Science",
    "level": "international",
@@ -5726,6 +6979,58 @@
    "verified": false
   },
   {
+   "id": "koerber-stiftung-deutscher-studienpreis",
+   "funder": "Koerber-Stiftung",
+   "level": "DE-foundation",
+   "programme": "Deutscher Studienpreis (dissertation prize)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-01",
+   "deadlines": [
+    {
+     "date": "2027-03-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 25000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "no_limit",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.uni-marburg.de/de/forschung/talente/aktuelles/nachrichten/bewerbung-deutscher-studienpreis-2027"
+   },
+   "tags": [
+    "prize"
+   ],
+   "source_url": "https://koerber-stiftung.de/projekte/deutscher-studienpreis/",
+   "verified": true
+  },
+  {
    "id": "konrad-adenauer-stiftung-promotionsfoerderung",
    "funder": "Konrad-Adenauer-Stiftung",
    "level": "DE-foundation",
@@ -5781,6 +7086,54 @@
    ],
    "source_url": "https://www.kas.de/web/begabtenfoerderung-und-kultur/promotionsfoerderung",
    "verified": false
+  },
+  {
+   "id": "kwi-international-fellowships",
+   "funder": "Kulturwissenschaftliches Institut Essen (KWI)",
+   "level": "DE-foundation",
+   "programme": "KWI International Fellowships",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "postdoc"
+   ],
+   "career_stages_unclear": [
+    "independent_pi"
+   ],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": 6.0,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.kulturwissenschaften.de/cfa-join-the-13th-cohort-kwi-fellowships/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.kulturwissenschaften.de/cfa-join-the-13th-cohort-kwi-fellowships/",
+   "verified": true
   },
   {
    "id": "landesanstalt-fuer-medien-nrw-commissioned-research",
@@ -6625,6 +7978,67 @@
    "verified": false
   },
   {
+   "id": "mozilla-foundation-mozilla-fellowship-2027",
+   "funder": "Mozilla Foundation",
+   "level": "international",
+   "programme": "Mozilla Fellowship 2027",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2026-12-17",
+   "deadlines": [
+    {
+     "date": "2026-12-17",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "full_proposal",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 12,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "phd"
+   ],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "no",
+    "phd_window_status": "not_applicable",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications",
+   "verified": true
+  },
+  {
    "id": "msca-citizens",
    "funder": "European Commission (MSCA)",
    "level": "EU",
@@ -7296,6 +8710,65 @@
    "verified": false
   },
   {
+   "id": "stiftung-innovation-in-der-hochschullehre-freiraum-2028",
+   "funder": "Stiftung Innovation in der Hochschullehre",
+   "level": "DE-federal",
+   "programme": "Freiraum 2028 (teaching innovation)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-21",
+   "deadlines": [
+    {
+     "date": "2027-01-11",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 400000,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [
+    "phd"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.uni-erfurt.de/en/teaching/stakeholders-and-news/news-detail/freiraum-2028-supporting-innovative-teaching-ideas"
+   },
+   "tags": [],
+   "source_url": "https://stiftung-hochschullehre.de/foerderung/freiraum/",
+   "verified": true
+  },
+  {
    "id": "stiftung-mercator-project-funding",
    "funder": "Stiftung Mercator",
    "level": "DE-foundation",
@@ -7545,6 +9018,54 @@
    "verified": false
   },
   {
+   "id": "villa-vigoni-deutsch-italienische-zusammenarbeit-in-den",
+   "funder": "Villa Vigoni",
+   "level": "international",
+   "programme": "Deutsch-italienische Zusammenarbeit in den Geistes- und Sozialwissenschaften (conferences)",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany_or_abroad",
+    "nomination_only": false,
+    "verified": "no",
+    "source_url": "https://dfg.de/en/research-funding/funding-opportunities/countries-regions/italy/villa-vigoni"
+   },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www.villavigoni.eu/de/project/ausschreibung-zur-deutsch-italienischen-zusammenarbeit/",
+   "verified": true
+  },
+  {
    "id": "volkswagenstiftung-change-fellowship",
    "funder": "VolkswagenStiftung",
    "level": "DE-foundation",
@@ -7792,6 +9313,63 @@
    "verified": true
   },
   {
+   "id": "volkswagenstiftung-taskforces-transformationswissen-ueber",
+   "funder": "VolkswagenStiftung",
+   "level": "DE-foundation",
+   "programme": "Taskforces: Transformationswissen ueber Demokratien im Wandel",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-01-27",
+   "deadlines": [
+    {
+     "date": "2027-01-27",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-08",
+     "kind": "full_proposal",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 450000,
+   "max_duration_months": 24,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "consortium",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.uni-bamberg.de/?id=31360"
+   },
+   "tags": [],
+   "source_url": "https://www.volkswagenstiftung.de/de/foerderung/foerderangebot/transformationswissen-ueber-demokratien-im-wandel-transdisziplinaere-perspektiven",
+   "verified": true
+  },
+  {
    "id": "weizenbaum-institut-affiliated-distinguished-fellowships",
    "funder": "Weizenbaum-Institut",
    "level": "DE-foundation",
@@ -7887,6 +9465,104 @@
    "verified": true
   },
   {
+   "id": "wuebben-stiftung-wissenschaft-sandpit-2027-bildung-und-ki",
+   "funder": "Wuebben Stiftung Wissenschaft",
+   "level": "DE-foundation",
+   "programme": "Sandpit 2027 'Bildung und KI'",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-03-31",
+   "deadlines": [
+    {
+     "date": "2027-03-31",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 50000,
+   "max_duration_months": null,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "unclear",
+    "host_region": "unclear",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.uni-bamberg.de/?id=31360"
+   },
+   "tags": [],
+   "source_url": "https://www.wuebben-stiftung-wissenschaft.org/program/sandpit",
+   "verified": true
+  },
+  {
+   "id": "zeit-stiftung-bucerius-phd-scholarship-programme-uncertainty",
+   "funder": "ZEIT STIFTUNG BUCERIUS",
+   "level": "DE-foundation",
+   "programme": "PhD scholarship programme 'Uncertainty'",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": true,
+   "next_deadline": null,
+   "deadlines": [],
+   "max_amount_eur": null,
+   "max_duration_months": 36,
+   "career_stages": [
+    "phd"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": false,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "candidate",
+    "phd_window_status": "not_applicable",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://zeit-stiftung.de/uncertainty"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://zeit-stiftung.de/uncertainty",
+   "verified": true
+  },
+  {
    "id": "zemki-universitaet-bremen-visiting-research-fellowship",
    "funder": "ZeMKI, Universitaet Bremen",
    "level": "DE-foundation",
@@ -7933,6 +9609,60 @@
     "fellowship"
    ],
    "source_url": "https://zemki.uni-bremen.de/en/call-for-applications-zemki-visiting-research-fellowship-2026",
+   "verified": true
+  },
+  {
+   "id": "zif-bielefeld-special-call-practices-of-interdisciplinary",
+   "funder": "ZiF Bielefeld",
+   "level": "DE-foundation",
+   "programme": "Special call 'Practices of Interdisciplinary Research' (fellowships 2028/29)",
+   "status": "active",
+   "deadline_kind": "one_off",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-02-09",
+   "deadlines": [
+    {
+     "date": "2027-02-09",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": 6,
+   "career_stages": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "career_stages_unclear": [],
+   "eligibility": {
+    "phd_required": true,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "yes",
+    "phd_window_status": "no_limit",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "germany",
+    "nomination_only": false,
+    "verified": "yes",
+    "source_url": "https://www.uni-bielefeld.de/einrichtungen/zif/funding/special-call/"
+   },
+   "tags": [
+    "fellowship"
+   ],
+   "source_url": "https://www.uni-bielefeld.de/einrichtungen/zif/funding/special-call/",
    "verified": true
   }
  ]
