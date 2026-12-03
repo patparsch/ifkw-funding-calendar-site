@@ -1,6 +1,6 @@
 {
  "schema_version": 3,
- "updated": "2026-12-02 13:30:34",
+ "updated": "2026-12-03 10:15:19",
  "count": 162,
  "calls": [
   {
@@ -90,12 +90,12 @@
     "host_region": "germany",
     "nomination_only": true,
     "verified": "yes",
-    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z"
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/alexander-von-humboldt-professorship"
    },
    "tags": [
     "nomination-only"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/alexander-von-humboldt-professorship",
    "verified": true
   },
   {
@@ -186,10 +186,10 @@
     "host_region": "germany",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z"
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/henriette-herz-scouting-programme"
    },
    "tags": [],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/henriette-herz-scouting-programme",
    "verified": true
   },
   {
@@ -232,13 +232,13 @@
     "host_region": "germany",
     "nomination_only": true,
     "verified": "yes",
-    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z"
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-award"
    },
    "tags": [
     "nomination-only",
     "prize"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-award",
    "verified": true
   },
   {
@@ -249,11 +249,21 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": "2027-03-15",
+   "next_deadline": null,
    "deadlines": [
     {
      "date": "2027-03-15",
-     "kind": "submission",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-15",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-11-15",
+     "kind": "opens",
      "estimated": false
     }
    ],
@@ -339,12 +349,12 @@
     "host_region": "abroad",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/japan-society-for-the-promotion-of-science-jsps-research-fellowship"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/japan-society-for-the-promotion-of-science-jsps-research-fellowship",
    "verified": true
   },
   {
@@ -388,12 +398,12 @@
     "host_region": "abroad",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/national-science-and-technology-council-nstc-research-fellowship"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/national-science-and-technology-council-nstc-research-fellowship",
    "verified": true
   },
   {
@@ -440,12 +450,12 @@
     "host_region": "germany",
     "nomination_only": true,
     "verified": "yes",
-    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z"
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/philipp-schwartz-initiative"
    },
    "tags": [
     "nomination-only"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/philipp-schwartz-initiative",
    "verified": true
   },
   {
@@ -453,7 +463,7 @@
    "funder": "Alexander von Humboldt-Stiftung",
    "level": "DE-federal",
    "programme": "Sofja Kovalevskaja Award / German Chancellor Fellowship",
-   "status": "paused",
+   "status": "closed",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": true,
    "next_deadline": null,
@@ -487,13 +497,13 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/sofja-kovalevskaja-award"
    },
    "tags": [
     "fellowship",
     "prize"
    ],
-   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/programmes-a-to-z",
+   "source_url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/sofja-kovalevskaja-award",
    "verified": false
   },
   {
@@ -583,12 +593,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.avicenna-studienwerk.de/stipendium/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.avicenna-studienwerk.de",
+   "source_url": "https://www.avicenna-studienwerk.de/stipendium/",
    "verified": false
   },
   {
@@ -599,8 +609,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-04-15",
+   "deadlines": [
+    {
+     "date": "2027-04-15",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-10-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": 20000,
    "max_duration_months": null,
    "career_stages": [
@@ -632,10 +653,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.bacatec.de/en/projektfoerderung.html"
    },
    "tags": [],
-   "source_url": "https://lmu.de/en/about-lmu/international-network/lmu-nyu-research-cooperation-program/",
+   "source_url": "https://www.bacatec.de/en/projektfoerderung.html",
    "verified": true
   },
   {
@@ -659,7 +680,7 @@
     "phd_required": true,
     "years_since_phd_min": null,
     "years_since_phd_max": null,
-    "age_max": 35,
+    "age_max": 34,
     "professorship": null,
     "gender": null,
     "citizenship": null,
@@ -787,6 +808,11 @@
    "deadlines": [
     {
      "date": "2027-04-15",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-11-15",
      "kind": "submission",
      "estimated": false
     }
@@ -1110,7 +1136,7 @@
    "funder": "Bayerische Landeszentrale fuer neue Medien (BLM)",
    "level": "Bavaria",
    "programme": "Commissioned studies / Innovationsfoerderung 2026",
-   "status": "active",
+   "status": "closed",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
    "next_deadline": null,
@@ -1342,7 +1368,7 @@
    "funder": "Bundeszentrale fuer politische Bildung (bpb)",
    "level": "DE-federal",
    "programme": "Demokratie im Netz 2.0",
-   "status": "active",
+   "status": "closed",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
    "next_deadline": null,
@@ -1377,10 +1403,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.bpb.de/die-bpb/foerderung/foerdermoeglichkeiten/578357/demokratie-im-netz-2-0/"
    },
    "tags": [],
-   "source_url": "https://bpb.de/system/files/dokument_pdf/Ausschreibung_Foerderprogramm_Demokratie_im_Netz_2.0.pdf",
+   "source_url": "https://www.bpb.de/die-bpb/foerderung/foerdermoeglichkeiten/578357/demokratie-im-netz-2-0/",
    "verified": true
   },
   {
@@ -1424,12 +1450,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://casbs.stanford.edu/apply-casbs-fellowship"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://casbs.stanford.edu",
+   "source_url": "https://casbs.stanford.edu/apply-casbs-fellowship",
    "verified": false
   },
   {
@@ -1518,10 +1544,10 @@
     "host_region": "lmu",
     "nomination_only": false,
     "verified": "partial",
-    "source_url": "https://www.lmu.de/en/about-lmu/working-at-lmu/academic-careers/funding-opportunities/"
+    "source_url": "https://www.cas.lmu.de/en/programs/junior-researchers-in-residence/call-for-proposals"
    },
    "tags": [],
-   "source_url": "https://cms-cdn.lmu.de/media/42-cas/downloads/call-junior-researcher-in-residence-sose-2026.pdf",
+   "source_url": "https://www.cas.lmu.de/en/programs/junior-researchers-in-residence/call-for-proposals",
    "verified": true
   },
   {
@@ -1564,12 +1590,12 @@
     "host_region": "lmu",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.cas.lmu.de/en/programs/visiting-fellowships/call-for-applications/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.lmu.de/en/about-lmu/working-at-lmu/academic-careers/funding-opportunities/",
+   "source_url": "https://www.cas.lmu.de/en/programs/visiting-fellowships/call-for-applications/",
    "verified": false
   },
   {
@@ -1612,10 +1638,10 @@
     "host_region": "any",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://www.findmymoney.app/opportunities/cost-open-call-2026-cost-actions/"
+    "source_url": "https://www.cost.eu/uploads/2026/03/2026-1-COST_Open_Call_Announcement.pdf"
    },
    "tags": [],
-   "source_url": "https://www.findmymoney.app/opportunities/cost-open-call-2026-cost-actions/",
+   "source_url": "https://www.cost.eu/uploads/2026/03/2026-1-COST_Open_Call_Announcement.pdf",
    "verified": true
   },
   {
@@ -1656,7 +1682,7 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.cusanuswerk.de"
    },
    "tags": [
     "fellowship"
@@ -1724,7 +1750,7 @@
    "next_deadline": null,
    "deadlines": [],
    "max_amount_eur": null,
-   "max_duration_months": null,
+   "max_duration_months": 6,
    "career_stages": [
     "postdoc",
     "independent_pi",
@@ -1753,10 +1779,10 @@
     "host_region": "abroad",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.daad.de/de/im-ausland-studieren-forschen-lehren/lehren-im-ausland/dozenturen/kurz-und-langzeitdozenturen/"
    },
    "tags": [],
-   "source_url": "https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben/",
+   "source_url": "https://www.daad.de/de/im-ausland-studieren-forschen-lehren/lehren-im-ausland/dozenturen/kurz-und-langzeitdozenturen/",
    "verified": false
   },
   {
@@ -1991,12 +2017,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.daimler-benz-stiftung.de/application/ladenburger-diskurs/"
    },
    "tags": [
     "travel"
    ],
-   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "source_url": "https://www.daimler-benz-stiftung.de/application/ladenburger-diskurs/",
    "verified": false
   },
   {
@@ -2009,8 +2035,8 @@
    "deadline_kind_inferred": false,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": null,
-   "max_duration_months": null,
+   "max_amount_eur": 50000,
+   "max_duration_months": 24,
    "career_stages": [
     "postdoc"
    ],
@@ -2037,12 +2063,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.daimler-benz-stiftung.de/cms/images/foerdern/stipendienprogramm/2027/Ausschreibungsbedingungen_2027_deutsch.pdf"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "",
+   "source_url": "https://www.daimler-benz-stiftung.de/cms/images/foerdern/stipendienprogramm/2027/Ausschreibungsbedingungen_2027_deutsch.pdf",
    "verified": false
   },
   {
@@ -2197,8 +2223,14 @@
    "status": "active",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-03-31",
+   "deadlines": [
+    {
+     "date": "2027-03-31",
+     "kind": "outline",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [
@@ -2229,10 +2261,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-59"
    },
    "tags": [],
-   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-59",
    "verified": true
   },
   {
@@ -2243,10 +2275,16 @@
    "status": "active",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-03-15",
+   "deadlines": [
+    {
+     "date": "2027-03-15",
+     "kind": "full_proposal",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
-   "max_duration_months": null,
+   "max_duration_months": 60,
    "career_stages": [
     "independent_pi",
     "professor"
@@ -2276,10 +2314,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-82"
    },
    "tags": [],
-   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "source_url": "https://www.dfg.de/en/news/news-topics/announcements-proposals/2026/ifr-26-82",
    "verified": true
   },
   {
@@ -2510,13 +2548,13 @@
     "host_region": "germany",
     "nomination_only": true,
     "verified": "yes",
-    "source_url": "https://tu-dresden.de/forschung-transfer/services-fuer-forschende/preise-fuer-forschende/aktuelle-ausschreibungen/heinz-maier-leibnitz-preis"
+    "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/prizes/maier-leibnitz-prize"
    },
    "tags": [
     "nomination-only",
     "prize"
    ],
-   "source_url": "https://tu-dresden.de/forschung-transfer/services-fuer-forschende/preise-fuer-forschende/aktuelle-ausschreibungen/heinz-maier-leibnitz-preis",
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/prizes/maier-leibnitz-prize",
    "verified": true
   },
   {
@@ -2572,8 +2610,14 @@
    "status": "active",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-03-03",
+   "deadlines": [
+    {
+     "date": "2027-03-03",
+     "kind": "outline",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [
@@ -2604,10 +2648,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76"
    },
    "tags": [],
-   "source_url": "https://www.uni-due.de/apps/rss.php?db=izfb&id=200",
+   "source_url": "https://www.dfg.de/de/aktuelles/neuigkeiten-themen/info-wissenschaft/2026/ifw-26-76",
    "verified": false
   },
   {
@@ -2834,10 +2878,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/coordinated-programmes/priority-programmes"
    },
    "tags": [],
-   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/calls-for-proposals",
+   "source_url": "https://www.dfg.de/en/research-funding/funding-opportunities/programmes/coordinated-programmes/priority-programmes",
    "verified": false
   },
   {
@@ -3166,12 +3210,12 @@
    "funder": "ECREA / YECREA",
    "level": "international",
    "programme": "Early-career fee waivers and travel grants for the European Communication Conference",
-   "status": "active",
+   "status": "closed",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": null,
+   "max_amount_eur": 310,
    "max_duration_months": null,
    "career_stages": [
     "phd",
@@ -3216,8 +3260,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-03-31",
+   "deadlines": [
+    {
+     "date": "2027-03-31",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-09-30",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -3246,12 +3301,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://eles-studienwerk.de/promovierendenfoerderung/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://eles-studienwerk.de",
+   "source_url": "https://eles-studienwerk.de/promovierendenfoerderung/",
    "verified": false
   },
   {
@@ -3260,7 +3315,7 @@
    "level": "Bavaria",
    "programme": "Marianne-Plehn-Programm",
    "status": "active",
-   "deadline_kind": "annual",
+   "deadline_kind": "always_open",
    "deadline_kind_inferred": true,
    "next_deadline": null,
    "deadlines": [],
@@ -3292,10 +3347,10 @@
     "host_region": "bavaria",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs/marianne-plehn-program"
    },
    "tags": [],
-   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs",
+   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs/marianne-plehn-program",
    "verified": true
   },
   {
@@ -3395,10 +3450,10 @@
     "host_region": "eu_associated",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://projektservice-mathematik.univie.ac.at/fileadmin/user_upload/p_projektservice_mathematik/PDFs/EU/ERC/2027/information-for-applicants_he-erc-stg-cog_en.pdf"
+    "source_url": "https://erc.europa.eu/apply-grant/consolidator-grant"
    },
    "tags": [],
-   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "source_url": "https://erc.europa.eu/apply-grant/consolidator-grant",
    "verified": true
   },
   {
@@ -3467,6 +3522,11 @@
      "date": "2027-03-10",
      "kind": "submission",
      "estimated": false
+    },
+    {
+     "date": "2027-09-16",
+     "kind": "submission",
+     "estimated": false
     }
    ],
    "max_amount_eur": 150000,
@@ -3516,7 +3576,7 @@
    "deadline_kind_inferred": false,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": 2000000,
+   "max_amount_eur": 1500000,
    "max_duration_months": 60,
    "career_stages": [
     "postdoc",
@@ -3547,10 +3607,10 @@
     "host_region": "eu_associated",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://projektservice-mathematik.univie.ac.at/fileadmin/user_upload/p_projektservice_mathematik/PDFs/EU/ERC/2027/information-for-applicants_he-erc-stg-cog_en.pdf"
+    "source_url": "https://erc.europa.eu/apply-grant/starting-grant"
    },
    "tags": [],
-   "source_url": "https://erc.europa.eu/system/files/2026-07/ERC_Work_Programme_2027.pdf",
+   "source_url": "https://erc.europa.eu/apply-grant/starting-grant",
    "verified": true
   },
   {
@@ -3746,10 +3806,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme/citizens-equality-rights-and-values-programme-overview_en"
    },
    "tags": [],
-   "source_url": "",
+   "source_url": "https://commission.europa.eu/funding-tenders/find-funding/eu-funding-programmes/citizens-equality-rights-and-values-programme/citizens-equality-rights-and-values-programme-overview_en",
    "verified": false
   },
   {
@@ -3905,7 +3965,7 @@
    "funder": "European Commission (Digital Europe)",
    "level": "EU",
    "programme": "EDMO hubs (DIGITAL-...-EDMO topics)",
-   "status": "active",
+   "status": "closed",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": false,
    "next_deadline": null,
@@ -3941,10 +4001,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://hadea.ec.europa.eu/calls-proposals/european-digital-media-observatory-hubs_en"
    },
    "tags": [],
-   "source_url": "",
+   "source_url": "https://hadea.ec.europa.eu/calls-proposals/european-digital-media-observatory-hubs_en",
    "verified": false
   },
   {
@@ -3988,10 +4048,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en"
    },
    "tags": [],
-   "source_url": "https://martel-innovate.com/news/2026/06/30/eu-council-fp10-horizon-europe-2028-2034/",
+   "source_url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en",
    "verified": true
   },
   {
@@ -4063,7 +4123,7 @@
      "estimated": false
     }
    ],
-   "max_amount_eur": null,
+   "max_amount_eur": 4000000,
    "max_duration_months": null,
    "career_stages": [
     "independent_pi",
@@ -4097,7 +4157,7 @@
     "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf"
    },
    "tags": [],
-   "source_url": "https://iuk-business-connect.org.uk/opportunities/horizon-europe-2026-27-culture-creativity-and-inclusive-society-cluster-2/",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-5-culture-creativity-and-inclusive-society_horizon-2026-2027_en.pdf",
    "verified": true
   },
   {
@@ -4324,7 +4384,12 @@
    "deadlines": [
     {
      "date": "2027-05-04",
-     "kind": "submission",
+     "kind": "outline",
+     "estimated": false
+    },
+    {
+     "date": "2027-09-30",
+     "kind": "full_proposal",
      "estimated": false
     }
    ],
@@ -4464,10 +4529,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "partial",
-    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE"
+    "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/organisations/jean-monnet-actions/modules"
    },
    "tags": [],
-   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+   "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/organisations/jean-monnet-actions/modules",
    "verified": true
   },
   {
@@ -4478,8 +4543,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-06-01",
+   "deadlines": [
+    {
+     "date": "2027-06-01",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-12-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -4508,12 +4584,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.evstudienwerk.de/stipendium/promotion/bewerbung/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.evstudienwerk.de",
+   "source_url": "https://www.evstudienwerk.de/stipendium/promotion/bewerbung/",
    "verified": false
   },
   {
@@ -4601,12 +4677,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.fes.de/studienfoerderung/bewerbung"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.fes.de",
+   "source_url": "https://www.fes.de/studienfoerderung/bewerbung",
    "verified": false
   },
   {
@@ -4617,8 +4693,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-04-30",
+   "deadlines": [
+    {
+     "date": "2027-04-30",
+     "kind": "submission",
+     "estimated": true
+    },
+    {
+     "date": "2027-10-31",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -4666,7 +4753,7 @@
    "next_deadline": null,
    "deadlines": [],
    "max_amount_eur": null,
-   "max_duration_months": 24,
+   "max_duration_months": 12,
    "career_stages": [
     "postdoc"
    ],
@@ -4674,7 +4761,7 @@
    "eligibility": {
     "phd_required": true,
     "years_since_phd_min": null,
-    "years_since_phd_max": null,
+    "years_since_phd_max": 2.0,
     "age_max": null,
     "professorship": null,
     "gender": null,
@@ -4693,12 +4780,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2020/04/FTS_en_Postdoc-stipends_April2020-1.pdf"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "source_url": "https://www.fritz-thyssen-stiftung.de/cms/wp-content/uploads/2020/04/FTS_en_Postdoc-stipends_April2020-1.pdf",
    "verified": false
   },
   {
@@ -4713,6 +4800,11 @@
    "deadlines": [
     {
      "date": "2027-02-01",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-09-01",
      "kind": "submission",
      "estimated": false
     }
@@ -4750,7 +4842,7 @@
     "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=4312"
    },
    "tags": [],
-   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=4312",
    "verified": true
   },
   {
@@ -4761,58 +4853,25 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
-   "max_amount_eur": null,
-   "max_duration_months": null,
-   "career_stages": [],
-   "career_stages_unclear": [
-    "postdoc",
-    "independent_pi",
-    "professor"
-   ],
-   "eligibility": {
-    "phd_required": null,
-    "years_since_phd_min": null,
-    "years_since_phd_max": null,
-    "age_max": null,
-    "professorship": null,
-    "gender": null,
-    "citizenship": null,
-    "applicant_type": "individual",
-    "phd_status": "unclear",
-    "phd_window_status": "unknown",
-    "age_limit_status": "unknown",
-    "years_since_habilitation_max": null,
-    "extension_max_years": null,
-    "habilitation": "unclear",
-    "berufbarkeit": "unclear",
-    "holds_professorship": "unclear",
-    "permanent_position": "unclear",
-    "citizenship_rule": "any",
-    "host_region": "any",
-    "nomination_only": false,
-    "verified": "partial",
-    "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=4313"
-   },
-   "tags": [
-    "travel"
-   ],
-   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
-   "verified": true
-  },
-  {
-   "id": "fritz-thyssen-stiftung-thyssenlesezeit",
-   "funder": "Fritz Thyssen Stiftung",
-   "level": "DE-foundation",
-   "programme": "ThyssenLesezeit",
-   "status": "active",
-   "deadline_kind": "annual",
-   "deadline_kind_inferred": false,
-   "next_deadline": "2027-07-31",
+   "next_deadline": "2027-02-28",
    "deadlines": [
     {
-     "date": "2027-07-31",
+     "date": "2027-02-28",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-05-31",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-08-31",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-11-30",
      "kind": "submission",
      "estimated": false
     }
@@ -4849,8 +4908,62 @@
     "verified": "partial",
     "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=4313"
    },
+   "tags": [
+    "travel"
+   ],
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=4313",
+   "verified": true
+  },
+  {
+   "id": "fritz-thyssen-stiftung-thyssenlesezeit",
+   "funder": "Fritz Thyssen Stiftung",
+   "level": "DE-foundation",
+   "programme": "ThyssenLesezeit",
+   "status": "active",
+   "deadline_kind": "annual",
+   "deadline_kind_inferred": false,
+   "next_deadline": "2027-07-31",
+   "deadlines": [
+    {
+     "date": "2027-07-31",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
+   "max_amount_eur": null,
+   "max_duration_months": null,
+   "career_stages": [],
+   "career_stages_unclear": [
+    "postdoc",
+    "independent_pi",
+    "professor"
+   ],
+   "eligibility": {
+    "phd_required": null,
+    "years_since_phd_min": null,
+    "years_since_phd_max": null,
+    "age_max": null,
+    "professorship": null,
+    "gender": null,
+    "citizenship": null,
+    "applicant_type": "individual",
+    "phd_status": "unclear",
+    "phd_window_status": "unknown",
+    "age_limit_status": "unknown",
+    "years_since_habilitation_max": null,
+    "extension_max_years": null,
+    "habilitation": "unclear",
+    "berufbarkeit": "unclear",
+    "holds_professorship": "unclear",
+    "permanent_position": "unclear",
+    "citizenship_rule": "any",
+    "host_region": "any",
+    "nomination_only": false,
+    "verified": "partial",
+    "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=6698"
+   },
    "tags": [],
-   "source_url": "https://www.fritz-thyssen-stiftung.de/en/",
+   "source_url": "https://www.fritz-thyssen-stiftung.de/en/?p=6698",
    "verified": true
   },
   {
@@ -5094,12 +5207,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.hss.de/stipendium/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.hss.de",
+   "source_url": "https://www.hss.de/stipendium/",
    "verified": false
   },
   {
@@ -5110,8 +5223,14 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-05-02",
+   "deadlines": [
+    {
+     "date": "2027-05-02",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -5140,12 +5259,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.boeckler.de/de/bewerbungsfristen-2669.htm"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.boeckler.de",
+   "source_url": "https://www.boeckler.de/de/bewerbungsfristen-2669.htm",
    "verified": false
   },
   {
@@ -5206,6 +5325,11 @@
    "deadlines": [
     {
      "date": "2027-03-01",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-09-01",
      "kind": "submission",
      "estimated": false
     }
@@ -5301,8 +5425,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-07-15",
+   "deadlines": [
+    {
+     "date": "2027-03-01",
+     "kind": "opens",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [],
@@ -5334,12 +5469,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://hanse-ias.de/en/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://uni-tuebingen.de/forschung/service/forschungsfoerdernachrichten/ausschreibungen/sozialwissenschaften/newsfullview-sozialwiss/article/the-hanse-wissenschaftskollegs-call-academic-call-and-call-for-the-arts-2026/",
+   "source_url": "https://hanse-ias.de/en/",
    "verified": true
   },
   {
@@ -5399,12 +5534,12 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": "2027-01-20",
+   "next_deadline": "2027-12-01",
    "deadlines": [
     {
-     "date": "2027-01-20",
-     "kind": "submission",
-     "estimated": false
+     "date": "2027-12-01",
+     "kind": "nomination",
+     "estimated": true
     }
    ],
    "max_amount_eur": null,
@@ -5454,8 +5589,14 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-01-31",
+   "deadlines": [
+    {
+     "date": "2027-01-31",
+     "kind": "nomination",
+     "estimated": true
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [
@@ -5532,10 +5673,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.ias.edu/sss/sss-fellowships"
    },
    "tags": [],
-   "source_url": "https://www.ias.edu",
+   "source_url": "https://www.ias.edu/sss/sss-fellowships",
    "verified": false
   },
   {
@@ -5543,13 +5684,13 @@
    "funder": "Joachim Herz Stiftung",
    "level": "DE-foundation",
    "programme": "Add-on Fellowships for Interdisciplinary Science",
-   "status": "active",
+   "status": "closed",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": 40000,
-   "max_duration_months": null,
+   "max_amount_eur": 12500,
+   "max_duration_months": 24,
    "career_stages": [
     "postdoc"
    ],
@@ -5576,12 +5717,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.joachim-herz-stiftung.de/en/research/promotion-of-young-talents/add-on-fellowship-for-interdisciplinary-life-science"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "",
+   "source_url": "https://www.joachim-herz-stiftung.de/en/research/promotion-of-young-talents/add-on-fellowship-for-interdisciplinary-life-science",
    "verified": false
   },
   {
@@ -5592,8 +5733,19 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-01-15",
+   "deadlines": [
+    {
+     "date": "2027-01-15",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-07-15",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -5622,12 +5774,12 @@
     "host_region": "germany",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://www.kas.de/documents/d/begabtenfoerderung-und-kultur/forderrichtlinien_promotionsforderung-26-10-01-"
+    "source_url": "https://www.kas.de/web/begabtenfoerderung-und-kultur/promotionsfoerderung"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://blogs.fau.de/wisofoerderausschreibungen/kategorie/03-nachwuchsfoerderung/3-2-stipendien",
+   "source_url": "https://www.kas.de/web/begabtenfoerderung-und-kultur/promotionsfoerderung",
    "verified": false
   },
   {
@@ -5876,7 +6028,7 @@
      "estimated": false
     }
    ],
-   "max_amount_eur": null,
+   "max_amount_eur": 900,
    "max_duration_months": null,
    "career_stages": [
     "phd"
@@ -5920,9 +6072,15 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": true,
-   "next_deadline": null,
-   "deadlines": [],
-   "max_amount_eur": null,
+   "next_deadline": "2027-01-17",
+   "deadlines": [
+    {
+     "date": "2027-01-17",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 40000,
    "max_duration_months": null,
    "career_stages": [],
    "career_stages_unclear": [
@@ -6016,7 +6174,7 @@
    "deadline_kind_inferred": true,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": null,
+   "max_amount_eur": 12000,
    "max_duration_months": null,
    "career_stages": [],
    "career_stages_unclear": [
@@ -6138,10 +6296,10 @@
     "host_region": "lmu",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-su-call-for-applications-2026.pdf"
+    "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-stellenbosch-university-su-research-cooperation-program/"
    },
    "tags": [],
-   "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-su-call-for-applications-2026.pdf",
+   "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-stellenbosch-university-su-research-cooperation-program/",
    "verified": true
   },
   {
@@ -6155,7 +6313,7 @@
    "next_deadline": null,
    "deadlines": [],
    "max_amount_eur": null,
-   "max_duration_months": 6,
+   "max_duration_months": 9,
    "career_stages": [
     "phd",
     "postdoc",
@@ -6184,10 +6342,10 @@
     "host_region": "lmu",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-ucb-call-2026.pdf"
+    "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-ucb-research-in-the-humanities/"
    },
    "tags": [],
-   "source_url": "https://cms-cdn.lmu.de/media/lmu/downloads/international/die-lmu/lmu-ucb-call-2026.pdf",
+   "source_url": "https://www.lmu.de/en/about-lmu/international-network/lmu-ucb-research-in-the-humanities/",
    "verified": true
   },
   {
@@ -6506,10 +6664,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/citizens"
    },
    "tags": [],
-   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/citizens",
    "verified": false
   },
   {
@@ -6550,10 +6708,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund"
    },
    "tags": [],
-   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/cofund",
    "verified": false
   },
   {
@@ -6596,10 +6754,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
    },
    "tags": [],
-   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
    "verified": false
   },
   {
@@ -6610,8 +6768,14 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-09-08",
+   "deadlines": [
+    {
+     "date": "2027-09-08",
+     "kind": "submission",
+     "estimated": true
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 24,
    "career_stages": [
@@ -6640,12 +6804,12 @@
     "host_region": "eu_associated",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://www.polito.it/sites/default/files/2026-06/Elegibility%20criteria%20PF%202026.pdf"
+    "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.nks-msc.de/en/MSCA-call-for-Postdoctoral-Fellowships-PF-2026-open-2774.html",
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027",
    "verified": true
   },
   {
@@ -6689,10 +6853,10 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges"
    },
    "tags": [],
-   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding",
+   "source_url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/staff-exchanges",
    "verified": false
   },
   {
@@ -6831,12 +6995,12 @@
     "host_region": "unclear",
     "nomination_only": true,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.otto-brenner-stiftung.de/wissenschaftsportal/projektantragsverfahren/"
    },
    "tags": [
     "nomination-only"
    ],
-   "source_url": "",
+   "source_url": "https://www.otto-brenner-stiftung.de/wissenschaftsportal/projektantragsverfahren/",
    "verified": false
   },
   {
@@ -6847,8 +7011,14 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-10-01",
+   "deadlines": [
+    {
+     "date": "2027-10-01",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -6877,12 +7047,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.rosalux.de/stiftung/studienwerk/stipendien/promotionsstipendium"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.rosalux.de",
+   "source_url": "https://www.rosalux.de/stiftung/studienwerk/stipendien/promotionsstipendium",
    "verified": false
   },
   {
@@ -6926,10 +7096,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://rudolf-augstein-stiftung.de/en/category/funding-area-journalism/"
    },
    "tags": [],
-   "source_url": "",
+   "source_url": "https://rudolf-augstein-stiftung.de/en/category/funding-area-journalism/",
    "verified": false
   },
   {
@@ -6940,8 +7110,14 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-06-22",
+   "deadlines": [
+    {
+     "date": "2027-06-22",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [],
@@ -6972,10 +7148,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.russellsage.org/apply/visiting-scholar"
    },
    "tags": [],
-   "source_url": "https://www.russellsage.org",
+   "source_url": "https://www.russellsage.org/apply/visiting-scholar",
    "verified": false
   },
   {
@@ -7019,12 +7195,12 @@
     "host_region": "unclear",
     "nomination_only": true,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.schoepflin-stiftung.de/en/grantmaking/journalism-funding/"
    },
    "tags": [
     "nomination-only"
    ],
-   "source_url": "",
+   "source_url": "https://www.schoepflin-stiftung.de/en/grantmaking/journalism-funding/",
    "verified": false
   },
   {
@@ -7111,12 +7287,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.sdw.org/studierende-und-promovierende/"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.sdw.org",
+   "source_url": "https://www.sdw.org/studierende-und-promovierende/",
    "verified": false
   },
   {
@@ -7159,10 +7335,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.stiftung-mercator.de/de/wie-wir-foerdern/informationen-fuer-antragstellende/"
    },
    "tags": [],
-   "source_url": "https://www.uni-saarland.de/dezernat/f/ausschreibungen/foerderer/weitere.html",
+   "source_url": "https://www.stiftung-mercator.de/de/wie-wir-foerdern/informationen-fuer-antragstellende/",
    "verified": false
   },
   {
@@ -7171,7 +7347,7 @@
    "level": "Bavaria",
    "programme": "Junior Research Groups",
    "status": "active",
-   "deadline_kind": "annual",
+   "deadline_kind": "one_off",
    "deadline_kind_inferred": true,
    "next_deadline": null,
    "deadlines": [],
@@ -7204,10 +7380,10 @@
     "host_region": "bavaria",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs/junior-research-groups"
    },
    "tags": [],
-   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs",
+   "source_url": "https://www.elitenetzwerk.bayern.de/en/home/funding-programs/junior-research-groups",
    "verified": true
   },
   {
@@ -7218,8 +7394,24 @@
    "status": "active",
    "deadline_kind": "annual",
    "deadline_kind_inferred": true,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-02-14",
+   "deadlines": [
+    {
+     "date": "2027-02-14",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-06-14",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2027-10-14",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": 36,
    "career_stages": [
@@ -7248,12 +7440,12 @@
     "host_region": "unclear",
     "nomination_only": false,
     "verified": "no",
-    "source_url": "https://www.uni-muenster.de/Safir/promotionsfoerderung/index.html"
+    "source_url": "https://www.studienstiftung.de/infos-fuer-promovierende/promotionsfoerderung-der-studienstiftung"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.studienstiftung.de",
+   "source_url": "https://www.studienstiftung.de/infos-fuer-promovierende/promotionsfoerderung-der-studienstiftung",
    "verified": false
   },
   {
@@ -7324,7 +7516,7 @@
    ],
    "eligibility": {
     "phd_required": null,
-    "years_since_phd_min": null,
+    "years_since_phd_min": 3.0,
     "years_since_phd_max": null,
     "age_max": null,
     "professorship": null,
@@ -7344,12 +7536,12 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.swedishcollegium.se/fellowships/general-fellowship-programme"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://www.swedishcollegium.se",
+   "source_url": "https://www.swedishcollegium.se/fellowships/general-fellowship-programme",
    "verified": false
   },
   {
@@ -7362,7 +7554,7 @@
    "deadline_kind_inferred": false,
    "next_deadline": null,
    "deadlines": [],
-   "max_amount_eur": null,
+   "max_amount_eur": 1800000,
    "max_duration_months": null,
    "career_stages": [],
    "career_stages_unclear": [
@@ -7398,7 +7590,7 @@
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://news.uni-goettingen.de/gauss-career/2026/03/14/volkswagen-foundation-change-fellowship-apply-by-16-april-2026-qa-sessions-on-30-march-and-10-april-2026/",
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/change-fellowship",
    "verified": true
   },
   {
@@ -7406,13 +7598,24 @@
    "funder": "VolkswagenStiftung",
    "level": "DE-foundation",
    "programme": "Momentum",
-   "status": "paused",
+   "status": "active",
    "deadline_kind": "one_off",
    "deadline_kind_inferred": true,
-   "next_deadline": null,
-   "deadlines": [],
-   "max_amount_eur": 1000000,
-   "max_duration_months": 60,
+   "next_deadline": "2027-04-06",
+   "deadlines": [
+    {
+     "date": "2027-04-06",
+     "kind": "submission",
+     "estimated": false
+    },
+    {
+     "date": "2028-04-04",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
+   "max_amount_eur": 1050000,
+   "max_duration_months": 72,
    "career_stages": [
     "professor"
    ],
@@ -7439,10 +7642,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/momentum-funding-recently-tenured-professors"
    },
    "tags": [],
-   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offers",
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/momentum-funding-recently-tenured-professors",
    "verified": false
   },
   {
@@ -7529,10 +7732,10 @@
     "host_region": "germany",
     "nomination_only": false,
     "verified": "partial",
-    "source_url": "https://researchradar.at/grants/vw-pioneering-research?lang=en"
+    "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/pioneering-research"
    },
    "tags": [],
-   "source_url": "https://researchradar.at/grants/vw-pioneering-research?lang=en",
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/pioneering-research",
    "verified": true
   },
   {
@@ -7540,11 +7743,17 @@
    "funder": "VolkswagenStiftung",
    "level": "DE-foundation",
    "programme": "Scoping Workshops",
-   "status": "closed",
-   "deadline_kind": "one_off",
+   "status": "active",
+   "deadline_kind": "annual",
    "deadline_kind_inferred": false,
-   "next_deadline": null,
-   "deadlines": [],
+   "next_deadline": "2027-03-02",
+   "deadlines": [
+    {
+     "date": "2027-03-02",
+     "kind": "submission",
+     "estimated": false
+    }
+   ],
    "max_amount_eur": null,
    "max_duration_months": null,
    "career_stages": [],
@@ -7576,10 +7785,10 @@
     "host_region": "unclear",
     "nomination_only": null,
     "verified": "no",
-    "source_url": null
+    "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/scoping-workshops"
    },
    "tags": [],
-   "source_url": "https://news.uni-goettingen.de/gauss-career/2026/03/14/volkswagen-foundation-change-fellowship-apply-by-16-april-2026-qa-sessions-on-30-march-and-10-april-2026/",
+   "source_url": "https://www.volkswagenstiftung.de/en/funding/funding-offer/scoping-workshops",
    "verified": true
   },
   {
@@ -7669,12 +7878,12 @@
     "host_region": "germany",
     "nomination_only": false,
     "verified": "yes",
-    "source_url": "https://opportunitydesk.org/2026/07/30/wissenschaftskolleg-zu-berlin-early-career-fellowships-in-the-humanities-and-social-sciences-2027-2028/"
+    "source_url": "https://www.wiko-berlin.de/en/fellows/applying"
    },
    "tags": [
     "fellowship"
    ],
-   "source_url": "https://opportunitydesk.org/2026/07/30/wissenschaftskolleg-zu-berlin-early-career-fellowships-in-the-humanities-and-social-sciences-2027-2028/",
+   "source_url": "https://www.wiko-berlin.de/en/fellows/applying",
    "verified": true
   },
   {
