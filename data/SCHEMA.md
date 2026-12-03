@@ -47,9 +47,38 @@ Each call has only these fields:
 `next_deadline` is a convenience snapshot. The UI should compute "next" from `deadlines`
 at view time, because the static file is only refreshed when it is re-exported.
 
+## Job postings: `jobs.json` (jobs schema version 1)
+
+`jobs.json` has `schema_version` (1), `updated`, `count` and a `jobs` list. It holds only open postings
+whose application deadline is today or later at export time. Each job has only these fields:
+
+| Field | Type | Example |
+|---|---|---|
+| `id` | string slug, stable | `"fu-puk-journalistik-for-1"` |
+| `institution` | string (employer name only) | `"Freie Universität Berlin"` |
+| `unit` | string or `null` (institute name only) | `"Institut für Publizistik- und Kommunikationswissenschaft"` |
+| `city` | string or `null` | `"Berlin"` |
+| `country` | ISO 3166-1 alpha-2 or `null` | `"DE"` |
+| `title` | string, official position title only (max 160 characters) | `"Wiss. Mitarbeiter*in (Praedoc)"` |
+| `career_stage` | `phd` \| `postdoc` \| `junior_professor` \| `professor` \| `other` | `"phd"` |
+| `position_type` | `phd_position` \| `research_associate` \| `postdoc` \| `group_leader` \| `lecturer` \| `w1` \| `w2` \| `w3` \| `assistant_professor` \| `associate_professor` \| `full_professor` \| `other` \| `null` | `"research_associate"` |
+| `pay_grade` | string or `null` (max 20 characters) | `"TV-L E13"` |
+| `fte_percent` | number or `null` | `75` |
+| `duration_months` | number or `null` (permanent or not stated) | `48` |
+| `tenure_track` | bool or `null` | `false` |
+| `deadline` | ISO date or `null` | `"2026-12-21"` |
+| `deadline_kind` | `fixed` \| `until_filled` (date = review starts) \| `unknown` | `"fixed"` |
+| `start_date` | ISO date or `null` | `"2027-04-01"` |
+| `relevance` | `core` (communication/media) \| `adjacent` | `"core"` |
+| `source_url` | URL of the official posting | `"https://..."` |
+| `verified` | bool, `true` if the deadline was read on the official posting | `true` |
+| `first_seen` | ISO date the posting was first recorded | `"2026-12-03"` |
+
+The same validator checks `jobs.json` (it recognises the file by its `jobs` list).
+
 ## What is not allowed in this repo
 
-No scraped or copied text: no call descriptions, eligibility text, PDFs or page snapshots. Only names, dates, numbers, tags and links to the original sources.
+No scraped or copied text: no call or job descriptions, eligibility text, PDFs or page snapshots. Only names, dates, numbers, tags and links to the original sources.
 
 `.github/scripts/validate-calls.mjs` enforces this schema before every deploy: unknown fields,
 values outside the lists above, multi-line text and text over 200 characters (160 for `programme`)

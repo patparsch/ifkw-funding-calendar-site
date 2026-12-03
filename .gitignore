@@ -14,6 +14,7 @@
 
 /data/*
 !/data/calls.json
+!/data/jobs.json
 !/data/SCHEMA.md
 
 *.pdf

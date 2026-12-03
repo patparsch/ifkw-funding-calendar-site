@@ -29,6 +29,9 @@ jobs:
       # or if anything other than the site files is in the repo.
       - name: Check data/calls.json against the public schema
         run: node .github/scripts/validate-calls.mjs data/calls.json
+      - name: Check data/jobs.json against the public jobs schema
+        run: |
+          if [ -f data/jobs.json ]; then node .github/scripts/validate-calls.mjs data/jobs.json; fi
       - name: Check the repo contains only allowed site files
         run: node .github/scripts/validate-calls.mjs --tree .
       - uses: actions/configure-pages@v5

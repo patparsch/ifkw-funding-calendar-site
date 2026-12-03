@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-// Validates data/calls.json against the public schema (data/SCHEMA.md, version 3).
+// Validates data/calls.json (schema v3) and data/jobs.json (jobs schema v1)
+// against the public schema in data/SCHEMA.md.
 // Fails on unknown fields, wrong types or values, and any long or multi-line
 // text, so scraped descriptions can never be published by accident.
 //
 //   node validate-calls.mjs path/to/calls.json      check the data file
+//   node validate-calls.mjs path/to/jobs.json       check the job postings file (detected by its "jobs" list)
 //   node validate-calls.mjs --tree path/to/site      check which files the site folder contains
 //
 // No dependencies; runs on Node 18+. This file lives in the public site repo
@@ -41,6 +43,11 @@ const E = {
   citizenship_rule: ["any", "german_only", "non_german_only", "non_eu_only", "integrated_in_germany", "based_abroad", "unclear"],
   host_region: ["germany", "bavaria", "lmu", "eu_associated", "abroad", "germany_or_abroad", "bavaria_or_france", "any", "unclear"],
   verified3: ["yes", "partial", "no"],
+  job_stage: ["phd", "postdoc", "junior_professor", "professor", "other"],
+  position_type: ["phd_position", "research_associate", "postdoc", "group_leader", "lecturer", "w1", "w2", "w3",
+    "assistant_professor", "associate_professor", "full_professor", "other"],
+  job_deadline_kind: ["fixed", "until_filled", "unknown"],
+  relevance: ["core", "adjacent"],
 };
 
 // ---- small checkers ---------------------------------------------------------
@@ -157,8 +164,9 @@ function checkData(path) {
   if (raw.length > MAX_FILE_BYTES) err(path, `file is ${raw.length} bytes, limit is ${MAX_FILE_BYTES}`);
   let doc;
   try { doc = JSON.parse(raw.toString("utf8")); } catch (e) { return err(path, `not valid JSON: ${e.message}`); }
+  if (!isObj(doc)) return err("top level", "must be an object");
+  if ("jobs" in doc) return checkJobs(doc);
   exactKeys("top level", doc, ["schema_version", "updated", "count", "calls"]);
-  if (!isObj(doc)) return;
   if (doc.schema_version !== 3) err("schema_version", `must be 3 (this checker knows schema v3), got ${doc.schema_version}`);
   str("updated", doc.updated, 30, { nullable: true, pattern: /^\d{4}-\d{2}-\d{2}([ T][0-9:.+Z-]+)?$/ });
   if (!Array.isArray(doc.calls)) return err("calls", "must be a list");
@@ -174,10 +182,59 @@ function checkData(path) {
   scanStrings("calls", doc.calls);
 }
 
+// ---- job postings (data/jobs.json, jobs schema v1) ----------------------------
+const JOB_KEYS = [
+  "id", "institution", "unit", "city", "country", "title", "career_stage", "position_type", "pay_grade",
+  "fte_percent", "duration_months", "tenure_track", "deadline", "deadline_kind", "start_date", "relevance",
+  "source_url", "verified", "first_seen",
+];
+
+function checkJob(j, i) {
+  const w = `jobs[${i}]${isObj(j) && typeof j.id === "string" ? ` (${j.id.slice(0, 60)})` : ""}`;
+  exactKeys(w, j, JOB_KEYS);
+  if (!isObj(j)) return;
+  str(`${w}.id`, j.id, MAX_TEXT.id, { pattern: SLUG });
+  str(`${w}.institution`, j.institution, MAX_TEXT.funder);
+  str(`${w}.unit`, j.unit, MAX_TEXT.funder, { nullable: true });
+  str(`${w}.city`, j.city, 60, { nullable: true });
+  str(`${w}.country`, j.country, 2, { nullable: true, pattern: /^[A-Z]{2}$/ });
+  str(`${w}.title`, j.title, MAX_TEXT.programme);
+  oneOf(`${w}.career_stage`, j.career_stage, E.job_stage);
+  oneOf(`${w}.position_type`, j.position_type, E.position_type, true);
+  str(`${w}.pay_grade`, j.pay_grade, 20, { nullable: true });
+  num(`${w}.fte_percent`, j.fte_percent);
+  num(`${w}.duration_months`, j.duration_months);
+  bool(`${w}.tenure_track`, j.tenure_track, true);
+  str(`${w}.deadline`, j.deadline, 10, { nullable: true, pattern: DATE });
+  oneOf(`${w}.deadline_kind`, j.deadline_kind, E.job_deadline_kind);
+  str(`${w}.start_date`, j.start_date, 10, { nullable: true, pattern: DATE });
+  oneOf(`${w}.relevance`, j.relevance, E.relevance);
+  url(`${w}.source_url`, j.source_url);
+  bool(`${w}.verified`, j.verified);
+  str(`${w}.first_seen`, j.first_seen, 10, { pattern: DATE });
+}
+
+function checkJobs(doc) {
+  exactKeys("top level", doc, ["schema_version", "updated", "count", "jobs"]);
+  if (doc.schema_version !== 1) err("schema_version", `must be 1 for jobs.json, got ${doc.schema_version}`);
+  str("updated", doc.updated, 30, { nullable: true, pattern: /^\d{4}-\d{2}-\d{2}([ T][0-9:.+Z-]+)?$/ });
+  if (!Array.isArray(doc.jobs)) return err("jobs", "must be a list");
+  if (doc.count !== doc.jobs.length) err("count", `is ${doc.count} but there are ${doc.jobs.length} jobs`);
+  const ids = new Set();
+  doc.jobs.forEach((j, i) => {
+    checkJob(j, i);
+    if (isObj(j)) {
+      if (ids.has(j.id)) err(`jobs[${i}].id`, `duplicate id "${j.id}"`);
+      ids.add(j.id);
+    }
+  });
+  scanStrings("jobs", doc.jobs);
+}
+
 // ---- site folder allowlist (public repo) ------------------------------------
 const TREE_ALLOWED = [
   /^\.gitignore$/, /^\.github\/.+\.(ya?ml|mjs)$/, /^index\.html$/, /^README\.md$/, /^LICENSE-ai-deadlines\.txt$/,
-  /^data\/calls\.json$/, /^data\/SCHEMA\.md$/,
+  /^data\/calls\.json$/, /^data\/jobs\.json$/, /^data\/SCHEMA\.md$/,
   /^assets\/[^/]+\.(js|css|svg|png|jpg|jpeg|webp|ico|woff2?)$/,
 ];
 function walk(dir) {
@@ -204,9 +261,9 @@ else if (args[0] && !args[0].startsWith("--")) checkData(args[0]);
 else { console.error("usage: validate-calls.mjs <calls.json> | --tree <site folder>"); process.exit(2); }
 
 if (errors.length) {
-  console.error(`calls.json check FAILED with ${errors.length} problem(s):`);
+  console.error(`${args[0] === "--tree" ? "Site folder" : args[0]} check FAILED with ${errors.length} problem(s):`);
   for (const e of errors.slice(0, 50)) console.error(`  - ${e}`);
   if (errors.length > 50) console.error(`  ... and ${errors.length - 50} more`);
   process.exit(1);
 }
-console.log(args[0] === "--tree" ? `Site folder OK: only allowed files.` : `calls.json OK.`);
+console.log(args[0] === "--tree" ? `Site folder OK: only allowed files.` : `${args[0].split(/[\\/]/).pop()} OK.`);
